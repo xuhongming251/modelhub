@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T12:23:36.636Z",
-  "lastRunId": 46256858036,
+  "updatedAt": "2026-11-29T12:52:09.256Z",
+  "lastRunId": 46264268315,
   "items": [
+    {
+      "id": "run_46264268315",
+      "run_id": 46264268315,
+      "artifact_id": 15311487104,
+      "filename": "wan2.2_t2v_high_noise_14B_fp8_scaled.safetensors",
+      "normalized_name": "wan2.2_t2v_high_noise_14b_fp8_scaled.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/ab6d8871410f",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-29T12:51:33Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46256858036",
       "run_id": 46256858036,
@@ -122448,19 +122461,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-06-18T07:39:29Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_27744104872",
-      "run_id": 27744104872,
-      "artifact_id": 7717010301,
-      "filename": "wan2.2_t2v_high_noise_14B_fp8_scaled.safetensors",
-      "normalized_name": "wan2.2_t2v_high_noise_14b_fp8_scaled.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/2dd43cb106fe",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-06-18T07:38:58Z",
       "workflow": "upload.yml"
     },
     {
