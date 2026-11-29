@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T12:56:26.592Z",
-  "lastRunId": 46264754317,
+  "updatedAt": "2026-11-29T12:57:22.301Z",
+  "lastRunId": 46264770728,
   "items": [
+    {
+      "id": "run_46264770728",
+      "run_id": 46264770728,
+      "artifact_id": 15311880398,
+      "filename": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "normalized_name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/ed9c49f39140",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-29T12:56:46Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46264754317",
       "run_id": 46264754317,
@@ -71956,19 +71969,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-08-09T11:11:44Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_31310107678",
-      "run_id": 31310107678,
-      "artifact_id": 9037134959,
-      "filename": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
-      "normalized_name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/bb1be469ac1c",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-08-09T11:11:26Z",
       "workflow": "upload.yml"
     },
     {
