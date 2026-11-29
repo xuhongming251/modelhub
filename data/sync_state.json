@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T10:37:56.484Z",
-  "lastRunId": 46253093165,
+  "updatedAt": "2026-11-29T10:43:18.168Z",
+  "lastRunId": 46253583802,
   "items": [
+    {
+      "id": "run_46253583802",
+      "run_id": 46253583802,
+      "artifact_id": 15307276147,
+      "filename": "egami-style-anima.safetensors",
+      "normalized_name": "egami-style-anima.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/3e5873522c8c",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-29T10:42:45Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46253093165",
       "run_id": 46253093165,
