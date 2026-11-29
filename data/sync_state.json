@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T21:39:18.248Z",
+  "updatedAt": "2026-11-29T21:42:10.679Z",
   "lastRunId": 46312086396,
   "items": [
+    {
+      "id": "run_46311642456",
+      "run_id": 46311642456,
+      "artifact_id": 15329919924,
+      "filename": "loxs20utopic20world.c5f05dfa31ed921894f476358ab7cf65.safetensors",
+      "normalized_name": "loxs20utopic20world.c5f05dfa31ed921894f476358ab7cf65.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/8891df579db8",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-29T21:41:35Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46311669328",
       "run_id": 46311669328,
@@ -178333,7 +178346,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 7,
+      "page": 8,
       "createdBefore": null,
       "exhausted": false
     }
