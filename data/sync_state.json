@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T10:50:43.905Z",
-  "lastRunId": 46254137290,
+  "updatedAt": "2026-11-29T11:23:54.273Z",
+  "lastRunId": 46256858036,
   "items": [
+    {
+      "id": "run_46256858036",
+      "run_id": 46256858036,
+      "artifact_id": 15308511024,
+      "filename": "Lise_Hohenstein__リィズホーエンシュタイン.safetensors",
+      "normalized_name": "lise_hohenstein__リィズホーエンシュタイン.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/6e93f950f234",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-29T11:23:19Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46254137290",
       "run_id": 46254137290,
@@ -178255,7 +178268,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 7,
+      "page": 8,
       "createdBefore": null,
       "exhausted": false
     }
