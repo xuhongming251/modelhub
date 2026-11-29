@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T00:57:30.756Z",
-  "lastRunId": 46208770299,
+  "updatedAt": "2026-11-29T01:01:22.773Z",
+  "lastRunId": 46209061485,
   "items": [
+    {
+      "id": "run_46209061485",
+      "run_id": 46209061485,
+      "artifact_id": 15288363811,
+      "filename": "Vagina_minimax-h3_epoch20.safetensors",
+      "normalized_name": "vagina_minimax-h3_epoch20.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/5f1aac72dae0",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-29T01:00:45Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46208770299",
       "run_id": 46208770299,
@@ -14,19 +27,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-11-29T00:56:55Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_46208558389",
-      "run_id": 46208558389,
-      "artifact_id": 15287834343,
-      "filename": "Vagina_minimax-h3_epoch20.safetensors",
-      "normalized_name": "vagina_minimax-h3_epoch20.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/67a1713d1f90",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-11-29T00:54:24Z",
       "workflow": "upload.yml"
     },
     {
