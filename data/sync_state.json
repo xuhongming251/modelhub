@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T13:13:49.751Z",
-  "lastRunId": 46266192169,
+  "updatedAt": "2026-11-29T14:15:04.559Z",
+  "lastRunId": 46271657931,
   "items": [
+    {
+      "id": "run_46271657931",
+      "run_id": 46271657931,
+      "artifact_id": 15314332361,
+      "filename": "lodestones-8-steps-dmd2-lora.safetensors",
+      "normalized_name": "lodestones-8-steps-dmd2-lora.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/32fe6945d398",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-29T14:14:18Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46266192169",
       "run_id": 46266192169,
@@ -6033,19 +6046,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-11-20T06:43:58Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_44689786334",
-      "run_id": 44689786334,
-      "artifact_id": 14607129540,
-      "filename": "lodestones-8-steps-dmd2-lora.safetensors",
-      "normalized_name": "lodestones-8-steps-dmd2-lora.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/2d3b8cd5bac5",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-11-20T06:43:49Z",
       "workflow": "upload.yml"
     },
     {
@@ -178294,7 +178294,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 7,
+      "page": 8,
       "createdBefore": null,
       "exhausted": false
     }
