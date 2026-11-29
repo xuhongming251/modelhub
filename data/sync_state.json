@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T20:47:59.047Z",
-  "lastRunId": 46271776330,
+  "updatedAt": "2026-11-29T21:35:35.501Z",
+  "lastRunId": 46312086396,
   "items": [
+    {
+      "id": "run_46312086396",
+      "run_id": 46312086396,
+      "artifact_id": 15330542911,
+      "filename": "mossImageFinalcutTurbo.5d37f0e05526f7aed1d16a0f745c2c6c.safetensors",
+      "normalized_name": "mossimagefinalcutturbo.5d37f0e05526f7aed1d16a0f745c2c6c.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/c74ebbc130ad",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-29T21:35:03Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46271738152",
       "run_id": 46271738152,
@@ -178307,7 +178320,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 8,
+      "page": 7,
       "createdBefore": null,
       "exhausted": false
     }
