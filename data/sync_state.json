@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T12:52:09.256Z",
-  "lastRunId": 46264268315,
+  "updatedAt": "2026-11-29T12:56:26.592Z",
+  "lastRunId": 46264754317,
   "items": [
+    {
+      "id": "run_46264754317",
+      "run_id": 46264754317,
+      "artifact_id": 15311457817,
+      "filename": "wan_2.1_vae.safetensors",
+      "normalized_name": "wan_2.1_vae.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/6a54fa19ccc4",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-29T12:55:52Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_46264288454",
+      "run_id": 46264288454,
+      "artifact_id": 15311084343,
+      "filename": "wan2.2_t2v_low_noise_14B_fp8_scaled.safetensors",
+      "normalized_name": "wan2.2_t2v_low_noise_14b_fp8_scaled.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/31945f21cf20",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-29T12:51:51Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46264268315",
       "run_id": 46264268315,
@@ -90133,19 +90159,6 @@
       "workflow": "upload.yml"
     },
     {
-      "id": "run_29661426886",
-      "run_id": 29661426886,
-      "artifact_id": 8434433205,
-      "filename": "wan_2.1_vae.safetensors",
-      "normalized_name": "wan_2.1_vae.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/2b9eba9f6de3",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-07-18T21:21:14Z",
-      "workflow": "upload.yml"
-    },
-    {
       "id": "run_29658815525",
       "run_id": 29658815525,
       "artifact_id": 8433720518,
@@ -97514,19 +97527,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-07-11T15:16:15Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_29157256485",
-      "run_id": 29157256485,
-      "artifact_id": 8249819732,
-      "filename": "wan2.2_t2v_low_noise_14B_fp8_scaled.safetensors",
-      "normalized_name": "wan2.2_t2v_low_noise_14b_fp8_scaled.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/16ebd61fb260",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-07-11T15:06:26Z",
       "workflow": "upload.yml"
     },
     {
