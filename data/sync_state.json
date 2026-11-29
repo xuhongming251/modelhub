@@ -1,8 +1,47 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T12:57:22.301Z",
-  "lastRunId": 46264770728,
+  "updatedAt": "2026-11-29T13:13:49.751Z",
+  "lastRunId": 46266192169,
   "items": [
+    {
+      "id": "run_46266192169",
+      "run_id": 46266192169,
+      "artifact_id": 15312426160,
+      "filename": "Moody-Vivid-Mix-V3_00001__clean-fp8.safetensors",
+      "normalized_name": "moody-vivid-mix-v3_00001__clean-fp8.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/69eb8deb0863",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-29T13:13:14Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_46264635912",
+      "run_id": 46264635912,
+      "artifact_id": 15312000680,
+      "filename": "ultima20NSFW20lv120.b092569b97f996e4bbaff0b925de6bca.safetensors",
+      "normalized_name": "ultima20nsfw20lv120.b092569b97f996e4bbaff0b925de6bca.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/dedf1b664ff9",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-29T12:57:18Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_46264844715",
+      "run_id": 46264844715,
+      "artifact_id": 15311656033,
+      "filename": "Civitai 模型文件",
+      "normalized_name": "civitai 模型文件",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/7a39a848ccc5",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-29T12:57:04Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46264770728",
       "run_id": 46264770728,
@@ -599,19 +638,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-11-28T10:38:43Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_46129407055",
-      "run_id": 46129407055,
-      "artifact_id": 15256463722,
-      "filename": "Civitai 模型文件",
-      "normalized_name": "civitai 模型文件",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/ad7d7ef0886f",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-11-28T09:13:27Z",
       "workflow": "upload.yml"
     },
     {
@@ -178268,7 +178294,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 8,
+      "page": 7,
       "createdBefore": null,
       "exhausted": false
     }
