@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T03:24:19.905Z",
-  "lastRunId": 46219612038,
+  "updatedAt": "2026-11-29T05:56:20.331Z",
+  "lastRunId": 46231147312,
   "items": [
+    {
+      "id": "run_46231147312",
+      "run_id": 46231147312,
+      "artifact_id": 15298485532,
+      "filename": "pns.safetensors",
+      "normalized_name": "pns.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/3d4f7e2fd420",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-29T05:55:44Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46219612038",
       "run_id": 46219612038,
