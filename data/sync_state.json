@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T14:17:04.696Z",
+  "updatedAt": "2026-11-29T14:33:15.181Z",
   "lastRunId": 46271776330,
   "items": [
+    {
+      "id": "run_46271738152",
+      "run_id": 46271738152,
+      "artifact_id": 15315520697,
+      "filename": "CatPony-Moss-real-v3.0.sft_bf16.safetensors",
+      "normalized_name": "catpony-moss-real-v3.0.sft_bf16.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/7a008e94e0e3",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-29T14:32:41Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46271776330",
       "run_id": 46271776330,
@@ -178294,7 +178307,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 8,
+      "page": 7,
       "createdBefore": null,
       "exhausted": false
     }
