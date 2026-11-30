@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T07:27:46.774Z",
-  "lastRunId": 46373612510,
+  "updatedAt": "2026-11-30T07:32:48.458Z",
+  "lastRunId": 46373902736,
   "items": [
+    {
+      "id": "run_46373902736",
+      "run_id": 46373902736,
+      "artifact_id": 15355329174,
+      "filename": "Minimax-h3_Singularity_ref2va_v2_pruned_int8.safetensors",
+      "normalized_name": "minimax-h3_singularity_ref2va_v2_pruned_int8.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/f6c94fe762c0",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-30T07:32:10Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46373612510",
       "run_id": 46373612510,
@@ -13859,19 +13872,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-11-07T04:07:44Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_42330588608",
-      "run_id": 42330588608,
-      "artifact_id": 13557606003,
-      "filename": "Minimax-h3_Singularity_ref2va_v2_pruned_int8.safetensors",
-      "normalized_name": "minimax-h3_singularity_ref2va_v2_pruned_int8.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/97acc5bd73fe",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-11-07T02:46:51Z",
       "workflow": "upload.yml"
     },
     {
