@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T05:49:40.821Z",
-  "lastRunId": 46362042696,
+  "updatedAt": "2026-11-30T06:11:50.498Z",
+  "lastRunId": 46364508716,
   "items": [
+    {
+      "id": "run_46364508716",
+      "run_id": 46364508716,
+      "artifact_id": 15351174860,
+      "filename": "ema_vae_fp16.safetensors",
+      "normalized_name": "ema_vae_fp16.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/ab84249a956f",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-30T06:11:11Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46362042696",
       "run_id": 46362042696,
@@ -39794,19 +39807,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-09-26T08:41:13Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_36229221809",
-      "run_id": 36229221809,
-      "artifact_id": 10902540405,
-      "filename": "ema_vae_fp16.safetensors",
-      "normalized_name": "ema_vae_fp16.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/bab9c86206f5",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-09-26T08:15:59Z",
       "workflow": "upload.yml"
     },
     {
