@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T08:32:02.383Z",
-  "lastRunId": 46382215892,
+  "updatedAt": "2026-11-30T08:45:15.926Z",
+  "lastRunId": 46382630324,
   "items": [
+    {
+      "id": "run_46382630324",
+      "run_id": 46382630324,
+      "artifact_id": 15360570082,
+      "filename": "WhirlWind_v100.safetensors",
+      "normalized_name": "whirlwind_v100.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/2034c6a05cf0",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-30T08:44:36Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46382215892",
       "run_id": 46382215892,
