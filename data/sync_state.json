@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T01:10:05.421Z",
-  "lastRunId": 46333122470,
+  "updatedAt": "2026-11-30T01:43:02.906Z",
+  "lastRunId": 46336353000,
   "items": [
+    {
+      "id": "run_46336353000",
+      "run_id": 46336353000,
+      "artifact_id": 15340375523,
+      "filename": "nikaGorgeusStileANIMA.W9bJ.safetensors",
+      "normalized_name": "nikagorgeusstileanima.w9bj.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/5e2f2fa17a9c",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-30T01:42:27Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46333122470",
       "run_id": 46333122470,
@@ -2614,19 +2627,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-11-26T07:47:44Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_45773439468",
-      "run_id": 45773439468,
-      "artifact_id": 15094538434,
-      "filename": "nikaGorgeusStileANIMA.W9bJ.safetensors",
-      "normalized_name": "nikagorgeusstileanima.w9bj.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/c03a1dea3636",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-11-26T07:12:22Z",
       "workflow": "upload.yml"
     },
     {
