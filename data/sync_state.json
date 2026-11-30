@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T13:36:24.610Z",
-  "lastRunId": 46429838848,
+  "updatedAt": "2026-11-30T13:46:02.591Z",
+  "lastRunId": 46431062309,
   "items": [
+    {
+      "id": "run_46431062309",
+      "run_id": 46431062309,
+      "artifact_id": 15385995630,
+      "filename": "MiniMax-H3_DenoMix_ref2va_pruned_int8_v3.safetensors",
+      "normalized_name": "minimax-h3_denomix_ref2va_pruned_int8_v3.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/15996dfe94f0",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-30T13:45:24Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46429838848",
       "run_id": 46429838848,
