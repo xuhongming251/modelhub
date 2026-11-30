@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T14:11:50.211Z",
-  "lastRunId": 46435583865,
+  "updatedAt": "2026-11-30T14:22:50.183Z",
+  "lastRunId": 46438081099,
   "items": [
+    {
+      "id": "run_46438081099",
+      "run_id": 46438081099,
+      "artifact_id": 15388651510,
+      "filename": "rife49.pth",
+      "normalized_name": "rife49.pth",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/355fde831699",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-30T14:22:07Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46435583865",
       "run_id": 46435583865,
@@ -171172,12 +171185,6 @@
       "normalized_name": "moodywildmix_v20distilled10steps_q8_0.gguf",
       "share_url": "https://pan.quark.cn/s/46015386d719",
       "completed_at": "2026-03-27T11:37:22Z"
-    },
-    {
-      "filename": "rife49.pth",
-      "normalized_name": "rife49.pth",
-      "share_url": "https://pan.quark.cn/s/32691bf6d8dd",
-      "completed_at": "2026-03-27T11:21:32Z"
     },
     {
       "filename": "rife47.pth",
