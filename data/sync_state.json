@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T04:49:23.036Z",
-  "lastRunId": 46355549177,
+  "updatedAt": "2026-11-30T04:54:47.324Z",
+  "lastRunId": 46356052689,
   "items": [
+    {
+      "id": "run_46356052689",
+      "run_id": 46356052689,
+      "artifact_id": 15348223886,
+      "filename": "Diving-Anima-Mature.safetensors",
+      "normalized_name": "diving-anima-mature.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/2473ca86e701",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-30T04:54:19Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_46355980934",
+      "run_id": 46355980934,
+      "artifact_id": 15347688521,
+      "filename": "Diving-Krea2-photo_v2_int8.safetensors",
+      "normalized_name": "diving-krea2-photo_v2_int8.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/85266a6cd5bf",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-30T04:54:11Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46355549177",
       "run_id": 46355549177,
