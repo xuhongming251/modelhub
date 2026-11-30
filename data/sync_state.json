@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T15:16:47.979Z",
-  "lastRunId": 46448098423,
+  "updatedAt": "2026-11-30T15:34:02.514Z",
+  "lastRunId": 46451546561,
   "items": [
+    {
+      "id": "run_46451546561",
+      "run_id": 46451546561,
+      "artifact_id": 15394746458,
+      "filename": "Breast_Implanter_Moss_v1.safetensors",
+      "normalized_name": "breast_implanter_moss_v1.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/a656143747d1",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-30T15:33:16Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46448098423",
       "run_id": 46448098423,
@@ -179276,7 +179289,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 8,
+      "page": 9,
       "createdBefore": null,
       "exhausted": false
     }
