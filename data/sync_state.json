@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T07:34:07.650Z",
-  "lastRunId": 46374428688,
+  "updatedAt": "2026-11-30T08:19:50.823Z",
+  "lastRunId": 46380585748,
   "items": [
+    {
+      "id": "run_46380585748",
+      "run_id": 46380585748,
+      "artifact_id": 15357474620,
+      "filename": "待转存模型文件",
+      "normalized_name": "待转存模型文件",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/5d72a69ca837",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-11-30T08:19:11Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46374428688",
       "run_id": 46374428688,
@@ -4772,19 +4785,6 @@
       "channel": "baidu",
       "channel_name": "Baidu",
       "completed_at": "2026-11-22T09:56:51Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_45009306790",
-      "run_id": 45009306790,
-      "artifact_id": 14749226339,
-      "filename": "待转存模型文件",
-      "normalized_name": "待转存模型文件",
-      "original_url": "",
-      "share_url": "https://pan.baidu.com/s/1EHDFTYcpAm8qtfv8WsUx_w?pwd=39bf",
-      "channel": "baidu",
-      "channel_name": "Baidu",
-      "completed_at": "2026-11-22T09:49:12Z",
       "workflow": "upload.yml"
     },
     {
