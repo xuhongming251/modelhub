@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T22:58:46.136Z",
-  "lastRunId": 46725215963,
+  "updatedAt": "2026-12-01T23:40:45.603Z",
+  "lastRunId": 46771823584,
   "items": [
+    {
+      "id": "run_46771823584",
+      "run_id": 46771823584,
+      "artifact_id": 15552327752,
+      "filename": "comfy-org-brand-assets.zip",
+      "normalized_name": "comfy-org-brand-assets.zip",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/e35aa99fd3d0",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-01T23:40:09Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46725215963",
       "run_id": 46725215963,
@@ -180233,7 +180246,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 9,
+      "page": 8,
       "createdBefore": null,
       "exhausted": false
     }
