@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T09:08:52.454Z",
-  "lastRunId": 46613371295,
+  "updatedAt": "2026-12-01T09:18:17.701Z",
+  "lastRunId": 46613530106,
   "items": [
+    {
+      "id": "run_46613530106",
+      "run_id": 46613530106,
+      "artifact_id": 15471585019,
+      "filename": "miaomiao20harem20EPS2.oZhb.safetensors",
+      "normalized_name": "miaomiao20harem20eps2.ozhb.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1mKqph7bz7YJM9rlIs7FbqQ?pwd=e943",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-01T09:17:37Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46613371295",
       "run_id": 46613371295,
@@ -69161,19 +69174,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-08-18T15:06:04Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_32152221811",
-      "run_id": 32152221811,
-      "artifact_id": 9330229725,
-      "filename": "miaomiao20harem20EPS2.oZhb.safetensors",
-      "normalized_name": "miaomiao20harem20eps2.ozhb.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/249e623c87ac",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-08-18T15:05:37Z",
       "workflow": "upload.yml"
     },
     {
