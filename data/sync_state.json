@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T15:43:33.322Z",
-  "lastRunId": 46682212552,
+  "updatedAt": "2026-12-01T15:45:23.279Z",
+  "lastRunId": 46682413778,
   "items": [
+    {
+      "id": "run_46682413778",
+      "run_id": 46682413778,
+      "artifact_id": 15507915250,
+      "filename": "finepornV7INT8.6c0c3460e3301fcee117aea429a52f21.safetensors",
+      "normalized_name": "finepornv7int8.6c0c3460e3301fcee117aea429a52f21.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/d5bdcf7dc54e",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-01T15:44:45Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46682212552",
       "run_id": 46682212552,
@@ -180129,7 +180142,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 9,
+      "page": 8,
       "createdBefore": null,
       "exhausted": false
     }
