@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T04:19:09.568Z",
-  "lastRunId": 46574662466,
+  "updatedAt": "2026-12-01T04:51:07.268Z",
+  "lastRunId": 46578552305,
   "items": [
+    {
+      "id": "run_46578552305",
+      "run_id": 46578552305,
+      "artifact_id": 15453268730,
+      "filename": "kanojo20x20kanojo20x.cQh1.safetensors",
+      "normalized_name": "kanojo20x20kanojo20x.cqh1.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/b20ceb885ce3",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-01T04:50:26Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46574662466",
       "run_id": 46574662466,
@@ -179653,7 +179666,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 8,
+      "page": 9,
       "createdBefore": null,
       "exhausted": false
     }
