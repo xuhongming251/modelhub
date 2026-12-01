@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T04:51:07.268Z",
+  "updatedAt": "2026-12-01T04:51:56.084Z",
   "lastRunId": 46578552305,
   "items": [
+    {
+      "id": "run_46576907194",
+      "run_id": 46576907194,
+      "artifact_id": 15453508129,
+      "filename": "DeltaMix 3.8B V9.safetensors",
+      "normalized_name": "deltamix 3.8b v9.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/7b461e624fd9",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-01T04:51:17Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46578552305",
       "run_id": 46578552305,
