@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T05:18:50.402Z",
-  "lastRunId": 46579986481,
+  "updatedAt": "2026-12-01T05:22:03.789Z",
+  "lastRunId": 46582247282,
   "items": [
+    {
+      "id": "run_46582247282",
+      "run_id": 46582247282,
+      "artifact_id": 15454878103,
+      "filename": "VideOCR-GPU-v1.6.0-CUDA-12.9-setup-x64.exe",
+      "normalized_name": "videocr-gpu-v1.6.0-cuda-12.9-setup-x64.exe",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/568a335390f5",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-01T05:21:20Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46579986481",
       "run_id": 46579986481,
