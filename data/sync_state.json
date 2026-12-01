@@ -1,8 +1,47 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T04:04:46.427Z",
-  "lastRunId": 46566204998,
+  "updatedAt": "2026-12-01T04:19:09.568Z",
+  "lastRunId": 46574662466,
   "items": [
+    {
+      "id": "run_46574662466",
+      "run_id": 46574662466,
+      "artifact_id": 15452172315,
+      "filename": "haniodon20anima20V2.WP31.safetensors",
+      "normalized_name": "haniodon20anima20v2.wp31.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/2ee557882f53",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-01T04:18:28Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_46573055070",
+      "run_id": 46573055070,
+      "artifact_id": 15451047786,
+      "filename": "moss Portrait.safetensors",
+      "normalized_name": "moss portrait.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/e7f839b42052",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-01T04:04:44Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_46573025692",
+      "run_id": 46573025692,
+      "artifact_id": 15452130075,
+      "filename": "krea2 asianAesthetic.safetensors",
+      "normalized_name": "krea2 asianaesthetic.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/1bf33e167821",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-01T04:04:30Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46566204998",
       "run_id": 46566204998,
@@ -179614,7 +179653,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 9,
+      "page": 8,
       "createdBefore": null,
       "exhausted": false
     }
