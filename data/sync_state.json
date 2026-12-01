@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T10:11:57.071Z",
-  "lastRunId": 46618332530,
+  "updatedAt": "2026-12-01T11:59:01.463Z",
+  "lastRunId": 46632763951,
   "items": [
+    {
+      "id": "run_46632763951",
+      "run_id": 46632763951,
+      "artifact_id": 15484543715,
+      "filename": "10erosMax8stepturboV10.a5a58ede7a3c8275d44b5ffeab3b3a81.safetensors",
+      "normalized_name": "10erosmax8stepturbov10.a5a58ede7a3c8275d44b5ffeab3b3a81.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/678577602e01",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-01T11:58:18Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46616971624",
       "run_id": 46616971624,
@@ -180109,7 +180122,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 2,
+      "page": 9,
       "createdBefore": null,
       "exhausted": false
     }
