@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T10:09:11.088Z",
+  "updatedAt": "2026-12-01T10:11:57.071Z",
   "lastRunId": 46618332530,
   "items": [
+    {
+      "id": "run_46616971624",
+      "run_id": 46616971624,
+      "artifact_id": 15473189289,
+      "filename": "darkbeast7xMmh3image.92218818acfa2072d5894c7de42039d8.safetensors",
+      "normalized_name": "darkbeast7xmmh3image.92218818acfa2072d5894c7de42039d8.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/e370d0294a19",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-01T10:11:35Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46613086460",
       "run_id": 46613086460,
@@ -180096,7 +180109,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 9,
+      "page": 2,
       "createdBefore": null,
       "exhausted": false
     }
