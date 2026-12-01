@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T06:32:48.297Z",
-  "lastRunId": 46591141340,
+  "updatedAt": "2026-12-01T06:34:14.167Z",
+  "lastRunId": 46591318241,
   "items": [
+    {
+      "id": "run_46591318241",
+      "run_id": 46591318241,
+      "artifact_id": 15459451920,
+      "filename": "gemma-4-26B-A4B-it-heretic-mmproj.q8_0.gguf",
+      "normalized_name": "gemma-4-26b-a4b-it-heretic-mmproj.q8_0.gguf",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/378ec662caba",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-01T06:33:32Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46591141340",
       "run_id": 46591141340,
