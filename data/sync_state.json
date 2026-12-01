@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T15:48:47.803Z",
+  "updatedAt": "2026-12-01T15:54:43.629Z",
   "lastRunId": 46683229335,
   "items": [
+    {
+      "id": "run_46682703440",
+      "run_id": 46682703440,
+      "artifact_id": 15507202555,
+      "filename": "dasiwaMossTwilightkiss.370ca61e0e634fc4018ff626089fdce4.safetensors",
+      "normalized_name": "dasiwamosstwilightkiss.370ca61e0e634fc4018ff626089fdce4.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/ef4aca59d4ea",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-01T15:54:00Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46683229335",
       "run_id": 46683229335,
@@ -180155,7 +180168,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 8,
+      "page": 9,
       "createdBefore": null,
       "exhausted": false
     }
