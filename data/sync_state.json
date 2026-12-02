@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T01:21:12.942Z",
-  "lastRunId": 46782199004,
+  "updatedAt": "2026-12-02T01:48:13.040Z",
+  "lastRunId": 46789773116,
   "items": [
+    {
+      "id": "run_46789773116",
+      "run_id": 46789773116,
+      "artifact_id": 15561861529,
+      "filename": "krea2 naiwa.safetensors",
+      "normalized_name": "krea2 naiwa.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/c2aa6323bf98",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-02T01:47:29Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46782156284",
       "run_id": 46782156284,
@@ -180246,7 +180259,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 8,
+      "page": 7,
       "createdBefore": null,
       "exhausted": false
     }
