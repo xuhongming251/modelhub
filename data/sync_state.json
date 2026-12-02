@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T04:58:34.452Z",
-  "lastRunId": 46813256498,
+  "updatedAt": "2026-12-02T05:02:26.533Z",
+  "lastRunId": 46814047244,
   "items": [
+    {
+      "id": "run_46814047244",
+      "run_id": 46814047244,
+      "artifact_id": 15571624545,
+      "filename": "Elaina-10.safetensors",
+      "normalized_name": "elaina-10.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/71cf2373e912",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-02T05:01:51Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46813256498",
       "run_id": 46813256498,
@@ -53,19 +66,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-12-02T04:52:51Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_46812882712",
-      "run_id": 46812882712,
-      "artifact_id": 15571644464,
-      "filename": "Elaina-10.safetensors",
-      "normalized_name": "elaina-10.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/b707a7a27a33",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-12-02T04:52:08Z",
       "workflow": "upload.yml"
     },
     {
