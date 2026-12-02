@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T04:55:13.275Z",
-  "lastRunId": 46813036343,
+  "updatedAt": "2026-12-02T04:58:34.452Z",
+  "lastRunId": 46813256498,
   "items": [
+    {
+      "id": "run_46813256498",
+      "run_id": 46813256498,
+      "artifact_id": 15571562998,
+      "filename": "Saint_Cecilia_IL_1.2.safetensors",
+      "normalized_name": "saint_cecilia_il_1.2.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/7acf41cc46eb",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-02T04:57:50Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_46812036762",
+      "run_id": 46812036762,
+      "artifact_id": 15571724804,
+      "filename": "ASTX Anima 2.9B Shift.safetensors",
+      "normalized_name": "astx anima 2.9b shift.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/f05739e48dad",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-02T04:54:53Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46813036343",
       "run_id": 46813036343,
