@@ -1,8 +1,60 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T18:06:42.568Z",
-  "lastRunId": 46902335713,
+  "updatedAt": "2026-12-02T22:21:04.666Z",
+  "lastRunId": 46983559700,
   "items": [
+    {
+      "id": "run_46983559700",
+      "run_id": 46983559700,
+      "artifact_id": 15660348857,
+      "filename": "realism20by20stable20yogi.TChV.safetensors",
+      "normalized_name": "realism20by20stable20yogi.tchv.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/3e72b184363b",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-02T22:20:27Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_46933368509",
+      "run_id": 46933368509,
+      "artifact_id": 15637131067,
+      "filename": "mossE794BBE9A38EE9AB98E58589E6B9BFE6B6.7a1d6e87ea66ff0574b0dfca40c3ea9c.safetensors",
+      "normalized_name": "mosse794bbe9a38ee9ab98e58589e6b9bfe6b6.7a1d6e87ea66ff0574b0dfca40c3ea9c.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1J0kwOmuCfs_qZdWBhxkAhw?pwd=f115",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-02T17:28:25Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_46931429125",
+      "run_id": 46931429125,
+      "artifact_id": 15632658831,
+      "filename": "torch-2.14.1+cu130-cp312-cp312-win_amd64.whl",
+      "normalized_name": "torch-2.14.1+cu130-cp312-cp312-win_amd64.whl",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/9f5c1a693d0a",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-02T17:06:48Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_46926760084",
+      "run_id": 46926760084,
+      "artifact_id": 15632695006,
+      "filename": "MOSS-功能-镜头控制.safetensors",
+      "normalized_name": "moss-功能-镜头控制.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/bbda3f7d9e60",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-02T16:35:22Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46902335713",
       "run_id": 46902335713,
@@ -66,19 +118,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-12-02T09:26:32Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_46846191143",
-      "run_id": 46846191143,
-      "artifact_id": 15587066452,
-      "filename": "torch-2.14.1+cu130-cp312-cp312-win_amd64.whl",
-      "normalized_name": "torch-2.14.1+cu130-cp312-cp312-win_amd64.whl",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/d071601f0047",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-12-02T08:58:12Z",
       "workflow": "upload.yml"
     },
     {
@@ -180415,7 +180454,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 6,
+      "page": 5,
       "createdBefore": null,
       "exhausted": false
     }
