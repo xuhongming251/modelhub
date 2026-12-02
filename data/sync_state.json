@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T05:26:00.651Z",
-  "lastRunId": 46816841066,
+  "updatedAt": "2026-12-02T06:36:34.268Z",
+  "lastRunId": 46825646832,
   "items": [
+    {
+      "id": "run_46825646832",
+      "run_id": 46825646832,
+      "artifact_id": 15577083766,
+      "filename": "moss_image_heal_fp16.safetensors",
+      "normalized_name": "moss_image_heal_fp16.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/4ad072b5147e",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-02T06:35:52Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46816841066",
       "run_id": 46816841066,
