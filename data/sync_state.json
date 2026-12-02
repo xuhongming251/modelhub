@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T07:26:21.436Z",
-  "lastRunId": 46829103661,
+  "updatedAt": "2026-12-02T08:58:49.089Z",
+  "lastRunId": 46846191143,
   "items": [
+    {
+      "id": "run_46846191143",
+      "run_id": 46846191143,
+      "artifact_id": 15587066452,
+      "filename": "torch-2.14.1+cu130-cp312-cp312-win_amd64.whl",
+      "normalized_name": "torch-2.14.1+cu130-cp312-cp312-win_amd64.whl",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/d071601f0047",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-02T08:58:12Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_46829103661",
       "run_id": 46829103661,
