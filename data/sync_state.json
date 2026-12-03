@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T17:00:33.348Z",
-  "lastRunId": 47157012024,
+  "updatedAt": "2026-12-03T17:02:09.533Z",
+  "lastRunId": 47157494705,
   "items": [
+    {
+      "id": "run_47157494705",
+      "run_id": 47157494705,
+      "artifact_id": 15751798670,
+      "filename": "seiMossC1St10000.8909ef0aada013a42deb8fdb4b034c84.safetensors",
+      "normalized_name": "seimossc1st10000.8909ef0aada013a42deb8fdb4b034c84.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/6321ce0af830",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-03T17:01:45Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_47157263077",
+      "run_id": 47157263077,
+      "artifact_id": 15752001962,
+      "filename": "ashimaHealGbcR32.a3d679e57a65cd22ae759a1eb57979b2.safetensors",
+      "normalized_name": "ashimahealgbcr32.a3d679e57a65cd22ae759a1eb57979b2.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/0320ea869f74",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-03T17:01:32Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_47157012024",
       "run_id": 47157012024,
@@ -180818,7 +180844,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 6,
+      "page": 5,
       "createdBefore": null,
       "exhausted": false
     }
