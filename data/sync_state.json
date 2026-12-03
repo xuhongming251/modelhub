@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T15:04:31.713Z",
-  "lastRunId": 47130237889,
+  "updatedAt": "2026-12-03T15:32:33.750Z",
+  "lastRunId": 47139269399,
   "items": [
+    {
+      "id": "run_47139269399",
+      "run_id": 47139269399,
+      "artifact_id": 15743651221,
+      "filename": "moss20C2B720E7BBAEE79C9FEF.HJaZ.safetensors",
+      "normalized_name": "moss20c2b720e7bbaee79c9fef.hjaz.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/d8defedc09a7",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-03T15:31:52Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_47129225195",
       "run_id": 47129225195,
@@ -20333,19 +20346,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-11-01T23:16:21Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_41360698341",
-      "run_id": 41360698341,
-      "artifact_id": 13105261546,
-      "filename": "moss20C2B720E7BBAEE79C9FEF.HJaZ.safetensors",
-      "normalized_name": "moss20c2b720e7bbaee79c9fef.hjaz.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/7ca86719d266",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-11-01T23:12:18Z",
       "workflow": "upload.yml"
     },
     {
