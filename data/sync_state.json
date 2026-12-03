@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T14:06:31.778Z",
+  "updatedAt": "2026-12-03T14:12:14.266Z",
   "lastRunId": 47122638016,
   "items": [
+    {
+      "id": "run_47120422354",
+      "run_id": 47120422354,
+      "artifact_id": 15730964795,
+      "filename": "hadesMOSSV10Turbo.ca517042824d0218d230a8ffd20f5fea.safetensors",
+      "normalized_name": "hadesmossv10turbo.ca517042824d0218d230a8ffd20f5fea.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/4bccedb0fd91",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-03T14:11:29Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_47119306562",
       "run_id": 47119306562,
@@ -180727,7 +180740,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 5,
+      "page": 6,
       "createdBefore": null,
       "exhausted": false
     }
