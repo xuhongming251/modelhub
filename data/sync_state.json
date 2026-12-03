@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T19:50:17.023Z",
-  "lastRunId": 47167666837,
+  "updatedAt": "2026-12-03T22:45:46.399Z",
+  "lastRunId": 47220444804,
   "items": [
+    {
+      "id": "run_47220444804",
+      "run_id": 47220444804,
+      "artifact_id": 15782465612,
+      "filename": "moodyMossMixV7100001.8c1bcb85be22fd234fc8b718e44e556a.safetensors",
+      "normalized_name": "moodymossmixv7100001.8c1bcb85be22fd234fc8b718e44e556a.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/5ede4a10b493",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-03T22:45:10Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_47167666837",
       "run_id": 47167666837,
@@ -378,19 +391,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-12-03T14:05:04Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_47118784998",
-      "run_id": 47118784998,
-      "artifact_id": 15728040710,
-      "filename": "moodyMossMixV7100001.8c1bcb85be22fd234fc8b718e44e556a.safetensors",
-      "normalized_name": "moodymossmixv7100001.8c1bcb85be22fd234fc8b718e44e556a.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/47463de61c08",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-12-03T13:45:06Z",
       "workflow": "upload.yml"
     },
     {
