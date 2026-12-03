@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T16:48:51.287Z",
-  "lastRunId": 47154769829,
+  "updatedAt": "2026-12-03T16:49:53.820Z",
+  "lastRunId": 47155045538,
   "items": [
+    {
+      "id": "run_47155045538",
+      "run_id": 47155045538,
+      "artifact_id": 15751840697,
+      "filename": "chen20binMOSSTS.5e97cd6ded3a454c22658ee9d4dff604.safetensors",
+      "normalized_name": "chen20binmossts.5e97cd6ded3a454c22658ee9d4dff604.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/d5c8fb7fd18a",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-03T16:49:18Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_47154769829",
       "run_id": 47154769829,
