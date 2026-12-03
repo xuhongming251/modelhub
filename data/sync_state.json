@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T09:55:31.724Z",
-  "lastRunId": 47080659479,
+  "updatedAt": "2026-12-03T10:07:31.650Z",
+  "lastRunId": 47082562837,
   "items": [
+    {
+      "id": "run_47082562837",
+      "run_id": 47082562837,
+      "artifact_id": 15706393307,
+      "filename": "rezeroSingleTrainer.ce8966e19b0a473d8380519141cbbdf7.safetensors",
+      "normalized_name": "rezerosingletrainer.ce8966e19b0a473d8380519141cbbdf7.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/25866bed939d",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-03T10:06:59Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_47080659479",
       "run_id": 47080659479,
