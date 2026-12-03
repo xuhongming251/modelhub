@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T17:19:14.666Z",
+  "updatedAt": "2026-12-03T17:20:32.464Z",
   "lastRunId": 47160738427,
   "items": [
+    {
+      "id": "run_47160489368",
+      "run_id": 47160489368,
+      "artifact_id": 15752998247,
+      "filename": "moss_image_heal_int8_convrot.safetensors",
+      "normalized_name": "moss_image_heal_int8_convrot.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/de8fb7a6343b",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-03T17:20:01Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_47160738427",
       "run_id": 47160738427,
@@ -13222,19 +13235,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-11-12T11:22:04Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_43188579048",
-      "run_id": 43188579048,
-      "artifact_id": 13929078740,
-      "filename": "moss_image_heal_int8_convrot.safetensors",
-      "normalized_name": "moss_image_heal_int8_convrot.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/d8ff56032437",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-11-12T09:08:32Z",
       "workflow": "upload.yml"
     },
     {
