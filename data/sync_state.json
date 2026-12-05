@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T16:09:59.901Z",
+  "updatedAt": "2026-12-05T18:19:44.475Z",
   "lastRunId": 47540176513,
   "items": [
+    {
+      "id": "run_47529392783",
+      "run_id": 47529392783,
+      "artifact_id": 15946497502,
+      "filename": "Civitai 模型文件",
+      "normalized_name": "civitai 模型文件",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1RYdxhls5nhY5MjPdj74-Gg?pwd=a531",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-05T18:19:08Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_47540176513",
       "run_id": 47540176513,
@@ -79,19 +92,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-12-03T22:45:10Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_47167666837",
-      "run_id": 47167666837,
-      "artifact_id": 15755553809,
-      "filename": "Civitai 模型文件",
-      "normalized_name": "civitai 模型文件",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/da76b0f70fa8",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-12-03T17:54:39Z",
       "workflow": "upload.yml"
     },
     {
