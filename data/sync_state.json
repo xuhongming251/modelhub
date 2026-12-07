@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T17:39:30.164Z",
-  "lastRunId": 47677755581,
+  "updatedAt": "2026-12-07T02:13:39.680Z",
+  "lastRunId": 47733111182,
   "items": [
+    {
+      "id": "run_47733111182",
+      "run_id": 47733111182,
+      "artifact_id": 16023420569,
+      "filename": "Impasto2.5D_ANIMA_v0.5.safetensors",
+      "normalized_name": "impasto2.5d_anima_v0.5.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1CwaNxT2LdTDhMro2NCVTdA?pwd=87da",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-07T02:12:55Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_47677755581",
       "run_id": 47677755581,
@@ -181065,7 +181078,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 7,
+      "page": 8,
       "createdBefore": null,
       "exhausted": false
     }
