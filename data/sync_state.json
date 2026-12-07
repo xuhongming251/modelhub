@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-07T03:33:09.688Z",
-  "lastRunId": 47742586189,
+  "updatedAt": "2026-12-07T04:04:29.775Z",
+  "lastRunId": 47746460624,
   "items": [
+    {
+      "id": "run_47746460624",
+      "run_id": 47746460624,
+      "artifact_id": 16028455841,
+      "filename": "Civitai 模型文件",
+      "normalized_name": "civitai 模型文件",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1py0Q2_04wlOpzMAc2Zu7TA?pwd=ad98",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-07T04:03:45Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_47742586189",
       "run_id": 47742586189,
@@ -144,19 +157,6 @@
       "channel": "baidu",
       "channel_name": "Baidu",
       "completed_at": "2026-12-05T18:49:20Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_47529392783",
-      "run_id": 47529392783,
-      "artifact_id": 15946497502,
-      "filename": "Civitai 模型文件",
-      "normalized_name": "civitai 模型文件",
-      "original_url": "",
-      "share_url": "https://pan.baidu.com/s/1RYdxhls5nhY5MjPdj74-Gg?pwd=a531",
-      "channel": "baidu",
-      "channel_name": "Baidu",
-      "completed_at": "2026-12-05T18:19:08Z",
       "workflow": "upload.yml"
     },
     {
