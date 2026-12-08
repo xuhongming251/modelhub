@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T18:36:56.901Z",
-  "lastRunId": 48131986221,
+  "updatedAt": "2026-12-08T18:50:31.672Z",
+  "lastRunId": 48134688174,
   "items": [
+    {
+      "id": "run_48134688174",
+      "run_id": 48134688174,
+      "artifact_id": 16199559954,
+      "filename": "QWEN21_OutfitSwap.safetensors",
+      "normalized_name": "qwen21_outfitswap.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1w2ngt17a8RSanayqdz-OpQ?pwd=192b",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-08T18:49:52Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_48131986221",
       "run_id": 48131986221,
