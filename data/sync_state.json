@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T18:29:28.581Z",
-  "lastRunId": 48130353393,
+  "updatedAt": "2026-12-08T18:36:56.901Z",
+  "lastRunId": 48131986221,
   "items": [
+    {
+      "id": "run_48131986221",
+      "run_id": 48131986221,
+      "artifact_id": 16199831789,
+      "filename": "QWEN21_Restore.safetensors",
+      "normalized_name": "qwen21_restore.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1KFQXj2hrOkqEHihbegCmAA?pwd=ab9a",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-08T18:36:09Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_48130353393",
       "run_id": 48130353393,
