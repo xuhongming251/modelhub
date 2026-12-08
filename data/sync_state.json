@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T20:02:03.953Z",
-  "lastRunId": 48148098263,
+  "updatedAt": "2026-12-08T20:31:44.393Z",
+  "lastRunId": 48152015703,
   "items": [
+    {
+      "id": "run_48152015703",
+      "run_id": 48152015703,
+      "artifact_id": 16211633874,
+      "filename": "qwen3.5_9b_w4a8_gptq.safetensors",
+      "normalized_name": "qwen3.5_9b_w4a8_gptq.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/17CJPeEk2LKvu4xM9zKIhQg?pwd=1a72",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-08T20:31:01Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_48148098263",
       "run_id": 48148098263,
@@ -18994,19 +19007,6 @@
       "channel": "baidu",
       "channel_name": "Baidu",
       "completed_at": "2026-11-03T17:55:07Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_41684856896",
-      "run_id": 41684856896,
-      "artifact_id": 13256230782,
-      "filename": "qwen3.5_9b_w4a8_gptq.safetensors",
-      "normalized_name": "qwen3.5_9b_w4a8_gptq.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.baidu.com/s/1Z1UDgKBOu6_ntAKREpIz2w?pwd=322d",
-      "channel": "baidu",
-      "channel_name": "Baidu",
-      "completed_at": "2026-11-03T17:50:23Z",
       "workflow": "upload.yml"
     },
     {
@@ -181273,7 +181273,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 8,
+      "page": 9,
       "createdBefore": null,
       "exhausted": false
     }
