@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T19:03:23.254Z",
-  "lastRunId": 48134688174,
+  "updatedAt": "2026-12-08T19:32:00.209Z",
+  "lastRunId": 48142805424,
   "items": [
+    {
+      "id": "run_48142805424",
+      "run_id": 48142805424,
+      "artifact_id": 16208195566,
+      "filename": "qwen-image-2.1-outpaint-v2.safetensors",
+      "normalized_name": "qwen-image-2.1-outpaint-v2.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1vgTSPumiNvBuj--4088x_g?pwd=2420",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-08T19:31:18Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_48069458334",
       "run_id": 48069458334,
@@ -181247,7 +181260,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 9,
+      "page": 8,
       "createdBefore": null,
       "exhausted": false
     }
