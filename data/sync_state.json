@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T20:36:21.366Z",
+  "updatedAt": "2026-12-08T21:29:45.938Z",
   "lastRunId": 48154624084,
   "items": [
     {
-      "id": "run_48153294182",
-      "run_id": 48153294182,
-      "artifact_id": 16212303788,
+      "id": "run_48152881715",
+      "run_id": 48152881715,
+      "artifact_id": 16218858888,
+      "filename": "minimax_h3_image_pruned_w4a8.safetensors",
+      "normalized_name": "minimax_h3_image_pruned_w4a8.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/15JkMboX6_4qXbPkbsiLjcg?pwd=e825",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-08T21:29:02Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_48152716649",
+      "run_id": 48152716649,
+      "artifact_id": 16213086104,
       "filename": "qwen3.5_9b_w4a8_gptq.safetensors",
       "normalized_name": "qwen3.5_9b_w4a8_gptq.safetensors",
       "original_url": "",
-      "share_url": "https://pan.baidu.com/s/1ychehTIUFKHyglDVveY_Nw?pwd=c0f5",
+      "share_url": "https://pan.baidu.com/s/1fisBFyKujs_MXVY5aa9JyQ?pwd=b784",
       "channel": "baidu",
       "channel_name": "Baidu",
-      "completed_at": "2026-12-08T20:35:36Z",
+      "completed_at": "2026-12-08T20:36:13Z",
       "workflow": "upload.yml"
     },
     {
@@ -11961,19 +11974,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-11-16T07:20:37Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_43822880798",
-      "run_id": 43822880798,
-      "artifact_id": 14205541115,
-      "filename": "minimax_h3_image_pruned_w4a8.safetensors",
-      "normalized_name": "minimax_h3_image_pruned_w4a8.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/af07aec816c7",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-11-16T07:20:30Z",
       "workflow": "upload.yml"
     },
     {
@@ -181286,7 +181286,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 9,
+      "page": 8,
       "createdBefore": null,
       "exhausted": false
     }
