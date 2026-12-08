@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T04:57:02.709Z",
-  "lastRunId": 47990171759,
+  "updatedAt": "2026-12-08T04:59:03.479Z",
+  "lastRunId": 47990417677,
   "items": [
+    {
+      "id": "run_47990417677",
+      "run_id": 47990417677,
+      "artifact_id": 16136971999,
+      "filename": "cudart-llama-bin-win-cuda-12.4-x64.zip",
+      "normalized_name": "cudart-llama-bin-win-cuda-12.4-x64.zip",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1PLnwS-vJFeToF-VASeAWrw?pwd=d62e",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-08T04:58:18Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_47990171759",
       "run_id": 47990171759,
@@ -11233,19 +11246,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-11-17T04:59:22Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_44020644119",
-      "run_id": 44020644119,
-      "artifact_id": 14300752653,
-      "filename": "cudart-llama-bin-win-cuda-12.4-x64.zip",
-      "normalized_name": "cudart-llama-bin-win-cuda-12.4-x64.zip",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/1aeba2268960",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-11-17T04:57:47Z",
       "workflow": "upload.yml"
     },
     {
