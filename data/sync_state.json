@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T05:11:04.046Z",
-  "lastRunId": 47992064609,
+  "updatedAt": "2026-12-08T05:56:15.011Z",
+  "lastRunId": 47997908852,
   "items": [
+    {
+      "id": "run_47997908852",
+      "run_id": 47997908852,
+      "artifact_id": 16139302744,
+      "filename": "4x-UltraSharpV2.safetensors",
+      "normalized_name": "4x-ultrasharpv2.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1NSLxzVHhPJjh-_3UKpPCPQ?pwd=a23f",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-08T05:55:27Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_47992064609",
       "run_id": 47992064609,
@@ -122539,19 +122552,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-06-21T11:45:44Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_27903034137",
-      "run_id": 27903034137,
-      "artifact_id": 7774877728,
-      "filename": "4x-UltraSharpV2.safetensors",
-      "normalized_name": "4x-ultrasharpv2.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/f9adcc9a0b25",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-06-21T11:36:05Z",
       "workflow": "upload.yml"
     },
     {
