@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T18:12:02.335Z",
+  "updatedAt": "2026-12-09T18:14:25.748Z",
   "lastRunId": 48367032983,
   "items": [
+    {
+      "id": "run_48314015062",
+      "run_id": 48314015062,
+      "artifact_id": 16317967632,
+      "filename": "strata-q4-lite-0.1.77-windows-x86_64-cuda-cuda12.tar.gz",
+      "normalized_name": "strata-q4-lite-0.1.77-windows-x86_64-cuda-cuda12.tar.gz",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1L46K0HlI3rO7rRPCVh6x3A?pwd=fa26",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-09T18:13:45Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_48367032983",
       "run_id": 48367032983,
