@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T22:01:10.813Z",
-  "lastRunId": 48154624084,
+  "updatedAt": "2026-12-09T00:44:16.826Z",
+  "lastRunId": 48198059202,
   "items": [
+    {
+      "id": "run_48198059202",
+      "run_id": 48198059202,
+      "artifact_id": 16234258761,
+      "filename": "celesteX1Anima.a909136984c825beeacf6d0ce897ec96.safetensors",
+      "normalized_name": "celestex1anima.a909136984c825beeacf6d0ce897ec96.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1OZTZzTa9a50exp0IT_Fpzg?pwd=7783",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-09T00:43:39Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_48152881715",
       "run_id": 48152881715,
@@ -181286,7 +181299,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 9,
+      "page": 8,
       "createdBefore": null,
       "exhausted": false
     }
