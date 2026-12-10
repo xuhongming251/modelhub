@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T09:06:48.345Z",
-  "lastRunId": 48510734983,
+  "updatedAt": "2026-12-10T13:54:16.848Z",
+  "lastRunId": 48561187149,
   "items": [
+    {
+      "id": "run_48561187149",
+      "run_id": 48561187149,
+      "artifact_id": 16413490607,
+      "filename": "xiao-wu-soul-land-all-forms-omniform",
+      "normalized_name": "xiao-wu-soul-land-all-forms-omniform",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1m5QLWB6nRrgO1gvW_iwbOQ?pwd=f5c8",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-10T13:53:29Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_48510734983",
       "run_id": 48510734983,
@@ -181507,7 +181520,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 9,
+      "page": 10,
       "createdBefore": null,
       "exhausted": false
     }
