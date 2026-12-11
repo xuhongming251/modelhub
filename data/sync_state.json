@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T09:17:01.295Z",
-  "lastRunId": 48752433698,
+  "updatedAt": "2026-12-11T14:46:46.120Z",
+  "lastRunId": 48805718189,
   "items": [
+    {
+      "id": "run_48805718189",
+      "run_id": 48805718189,
+      "artifact_id": 16534877582,
+      "filename": "pukeygoddessFemmesoule.d257906ec261d43fd5cdde9e6517c083.safetensors",
+      "normalized_name": "pukeygoddessfemmesoule.d257906ec261d43fd5cdde9e6517c083.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1OzJFWBvSFOk7jN6JKmsutQ?pwd=08e8",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-11T14:45:59Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_48752433698",
       "run_id": 48752433698,
@@ -181572,7 +181585,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 9,
+      "page": 10,
       "createdBefore": null,
       "exhausted": false
     }
