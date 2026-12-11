@@ -1,8 +1,47 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T03:07:38.535Z",
-  "lastRunId": 48702430894,
+  "updatedAt": "2026-12-11T09:17:01.295Z",
+  "lastRunId": 48752433698,
   "items": [
+    {
+      "id": "run_48752433698",
+      "run_id": 48752433698,
+      "artifact_id": 16504710215,
+      "filename": "clearvae-for-sd-xl",
+      "normalized_name": "clearvae-for-sd-xl",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1D8wc0gosb0RKOEwXrS0DPQ?pwd=10aa",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-11T09:16:35Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_48752406788",
+      "run_id": 48752406788,
+      "artifact_id": 16504476856,
+      "filename": "pony-diffusion-v6-xl",
+      "normalized_name": "pony-diffusion-v6-xl",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1rCgvT_RD4EXt3LKQCy1v3g?pwd=310a",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-11T09:16:20Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_48752315658",
+      "run_id": 48752315658,
+      "artifact_id": 16503584148,
+      "filename": "diffusion_pytorch_model.safetensors",
+      "normalized_name": "diffusion_pytorch_model.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1klAwvovWB1wgXdZCiQnYcQ?pwd=94d4",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-11T09:16:16Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_48702430894",
       "run_id": 48702430894,
@@ -33531,19 +33570,6 @@
       "workflow": "upload.yml"
     },
     {
-      "id": "run_38160144271",
-      "run_id": 38160144271,
-      "artifact_id": 11709109153,
-      "filename": "diffusion_pytorch_model.safetensors",
-      "normalized_name": "diffusion_pytorch_model.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/ab650751923a",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-10-11T17:34:12Z",
-      "workflow": "upload.yml"
-    },
-    {
       "id": "run_38155304843",
       "run_id": 38155304843,
       "artifact_id": 11708087623,
@@ -56850,19 +56876,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-09-03T14:58:26Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_33769280198",
-      "run_id": 33769280198,
-      "artifact_id": 9898893397,
-      "filename": "pony-diffusion-v6-xl",
-      "normalized_name": "pony-diffusion-v6-xl",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/4d07de61bda5",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-09-03T14:51:40Z",
       "workflow": "upload.yml"
     },
     {
@@ -181559,7 +181572,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 10,
+      "page": 9,
       "createdBefore": null,
       "exhausted": false
     }
