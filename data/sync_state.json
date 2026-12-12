@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T03:46:10.326Z",
-  "lastRunId": 48926784079,
+  "updatedAt": "2026-12-12T06:43:46.616Z",
+  "lastRunId": 48942942338,
   "items": [
+    {
+      "id": "run_48942942338",
+      "run_id": 48942942338,
+      "artifact_id": 16602904221,
+      "filename": "turboANIMAV47.d0b517cf26bca1c69f52db085fa1bda0.safetensors",
+      "normalized_name": "turboanimav47.d0b517cf26bca1c69f52db085fa1bda0.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1ty6gsLRegYqpKThCYM6P4Q?pwd=dc3d",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-12T06:43:03Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_48926784079",
       "run_id": 48926784079,
@@ -181638,7 +181651,7 @@
   "scanState": {
     "upload.yml": {
       "page": 1,
-      "createdBefore": "2026-11-30T06:48:08Z",
+      "createdBefore": "2026-11-30T07:23:09Z",
       "exhausted": false
     }
   }
