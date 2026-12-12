@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T14:46:59.152Z",
-  "lastRunId": 48987254607,
+  "updatedAt": "2026-12-12T14:53:14.306Z",
+  "lastRunId": 48987655158,
   "items": [
+    {
+      "id": "run_48987655158",
+      "run_id": 48987655158,
+      "artifact_id": 16622556667,
+      "filename": "pika_h3_flex_ref2va_v1_bf16.safetensors",
+      "normalized_name": "pika_h3_flex_ref2va_v1_bf16.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1ZiJcWfFve3Suw96jl_CD-g?pwd=9792",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-12T14:52:35Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_48987254607",
       "run_id": 48987254607,
@@ -181677,7 +181690,7 @@
   "scanState": {
     "upload.yml": {
       "page": 1,
-      "createdBefore": "2026-11-30T13:04:35Z",
+      "createdBefore": "2026-11-30T13:07:43Z",
       "exhausted": false
     }
   }
