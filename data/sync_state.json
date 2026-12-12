@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T18:33:04.377Z",
-  "lastRunId": 49007654328,
+  "updatedAt": "2026-12-12T18:57:34.197Z",
+  "lastRunId": 49012991993,
   "items": [
+    {
+      "id": "run_49012991993",
+      "run_id": 49012991993,
+      "artifact_id": 16633337178,
+      "filename": "qingxianziC1St4000.PogW.safetensors",
+      "normalized_name": "qingxianzic1st4000.pogw.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1Ur-7zQBps0t4mVwgzCEqHA?pwd=4592",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-12T18:57:05Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_49012965359",
+      "run_id": 49012965359,
+      "artifact_id": 16632489107,
+      "filename": "xiaowutongRawC1.NEAg.safetensors",
+      "normalized_name": "xiaowutongrawc1.neag.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/18stcZyVmPeeH-IHllkRIuQ?pwd=1d30",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-12T18:56:46Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49005299710",
       "run_id": 49005299710,
@@ -181781,7 +181807,7 @@
   "scanState": {
     "upload.yml": {
       "page": 1,
-      "createdBefore": "2026-11-30T14:04:53Z",
+      "createdBefore": "2026-11-30T14:21:40Z",
       "exhausted": false
     }
   }
