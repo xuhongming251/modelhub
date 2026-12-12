@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T18:58:26.245Z",
-  "lastRunId": 49013070700,
+  "updatedAt": "2026-12-12T18:59:19.124Z",
+  "lastRunId": 49013088005,
   "items": [
+    {
+      "id": "run_48992411711",
+      "run_id": 48992411711,
+      "artifact_id": 16632913217,
+      "filename": "qwen3vl_8b_fp8_scaled.safetensors",
+      "normalized_name": "qwen3vl_8b_fp8_scaled.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1SeULwUpHDga4JHW1xCUneA?pwd=07d1",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-12T18:58:36Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_49013088005",
+      "run_id": 49013088005,
+      "artifact_id": 16633402578,
+      "filename": "yaolingV1.Q5lP.safetensors",
+      "normalized_name": "yaolingv1.q5lp.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1SO1rK7OelyV0L93Pzq7f_A?pwd=714e",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-12T18:58:25Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49012976504",
       "run_id": 49012976504,
@@ -144,19 +170,6 @@
       "channel": "baidu",
       "channel_name": "Baidu",
       "completed_at": "2026-12-12T17:37:21Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_48991405810",
-      "run_id": 48991405810,
-      "artifact_id": 16624119797,
-      "filename": "qwen3vl_8b_fp8_scaled.safetensors",
-      "normalized_name": "qwen3vl_8b_fp8_scaled.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.baidu.com/s/17i_JfmFNFaobyzmaqveotg?pwd=67d2",
-      "channel": "baidu",
-      "channel_name": "Baidu",
-      "completed_at": "2026-12-12T15:38:02Z",
       "workflow": "upload.yml"
     },
     {
@@ -181858,8 +181871,8 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 10,
-      "createdBefore": null,
+      "page": 1,
+      "createdBefore": "2026-11-30T15:14:59Z",
       "exhausted": false
     }
   }
