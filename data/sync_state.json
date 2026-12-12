@@ -1,19 +1,19 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T19:08:12.484Z",
+  "updatedAt": "2026-12-12T19:19:32.378Z",
   "lastRunId": 49013088005,
   "items": [
     {
-      "id": "run_48992387441",
-      "run_id": 48992387441,
-      "artifact_id": 16633004530,
+      "id": "run_48992322436",
+      "run_id": 48992322436,
+      "artifact_id": 16634920116,
       "filename": "qwen3vl_8b_fp8_scaled.safetensors",
       "normalized_name": "qwen3vl_8b_fp8_scaled.safetensors",
       "original_url": "",
-      "share_url": "https://pan.baidu.com/s/1jpGKOPoEDfS6cTGkVHU0Hg?pwd=4d49",
+      "share_url": "https://pan.baidu.com/s/1nFx7u2Y09Bjx2wG9KoeqOg?pwd=91ff",
       "channel": "baidu",
       "channel_name": "Baidu",
-      "completed_at": "2026-12-12T19:07:30Z",
+      "completed_at": "2026-12-12T19:18:58Z",
       "workflow": "upload.yml"
     },
     {
@@ -181871,8 +181871,8 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 1,
-      "createdBefore": "2026-11-30T15:14:59Z",
+      "page": 10,
+      "createdBefore": null,
       "exhausted": false
     }
   }
