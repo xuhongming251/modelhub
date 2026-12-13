@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T18:15:20.918Z",
-  "lastRunId": 49135151815,
+  "updatedAt": "2026-12-13T21:00:20.079Z",
+  "lastRunId": 49163023687,
   "items": [
+    {
+      "id": "run_49163023687",
+      "run_id": 49163023687,
+      "artifact_id": 16696657952,
+      "filename": "Krea_2_yoneyama_mai_style",
+      "normalized_name": "krea_2_yoneyama_mai_style",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1NZWF6X4qpj0OLLOh51VYmw?pwd=ded8",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-13T20:59:40Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49135151815",
       "run_id": 49135151815,
@@ -181936,8 +181949,8 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 1,
-      "createdBefore": "2026-12-01T12:24:32Z",
+      "page": 10,
+      "createdBefore": null,
       "exhausted": false
     }
   }
