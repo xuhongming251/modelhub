@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T16:02:57.796Z",
-  "lastRunId": 49329193060,
+  "updatedAt": "2026-12-14T16:08:10.436Z",
+  "lastRunId": 49330351237,
   "items": [
+    {
+      "id": "run_49330351237",
+      "run_id": 49330351237,
+      "artifact_id": 16777586560,
+      "filename": "MOSS - Cameltoe.safetensors",
+      "normalized_name": "moss - cameltoe.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/128O0JSaybXmjWVxEekrztw?pwd=77ac",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-14T16:07:24Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49329193060",
       "run_id": 49329193060,
@@ -182067,7 +182080,7 @@
   "scanState": {
     "upload.yml": {
       "page": 1,
-      "createdBefore": "2026-12-03T02:03:35Z",
+      "createdBefore": "2026-12-03T08:13:53Z",
       "exhausted": false
     }
   }
