@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T05:20:54.769Z",
-  "lastRunId": 49218526365,
+  "updatedAt": "2026-12-14T07:11:39.891Z",
+  "lastRunId": 49232897411,
   "items": [
+    {
+      "id": "run_49232897411",
+      "run_id": 49232897411,
+      "artifact_id": 16724654083,
+      "filename": "buanimeNSFWStyleAnima.bef2cb0ad81a3672495f3de7bf70a972.safetensors",
+      "normalized_name": "buanimensfwstyleanima.bef2cb0ad81a3672495f3de7bf70a972.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1LgEUElEwvBbn8R21xYXjvw?pwd=fa63",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-14T07:10:54Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49218526365",
       "run_id": 49218526365,
@@ -181989,7 +182002,7 @@
   "scanState": {
     "upload.yml": {
       "page": 1,
-      "createdBefore": "2026-12-01T17:00:32Z",
+      "createdBefore": "2026-12-02T04:44:33Z",
       "exhausted": false
     }
   }
