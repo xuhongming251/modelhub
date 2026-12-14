@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T22:55:33.668Z",
-  "lastRunId": 49175245209,
+  "updatedAt": "2026-12-14T05:16:51.482Z",
+  "lastRunId": 49217988134,
   "items": [
+    {
+      "id": "run_49217988134",
+      "run_id": 49217988134,
+      "artifact_id": 16720245369,
+      "filename": "animaTemperature.8199e0bd67386e295e080b151becdef7.safetensors",
+      "normalized_name": "animatemperature.8199e0bd67386e295e080b151becdef7.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1W9EutAFplRGvdVDOQYhB3Q?pwd=87fe",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-14T05:16:00Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49175245209",
       "run_id": 49175245209,
@@ -181962,8 +181975,8 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 10,
-      "createdBefore": null,
+      "page": 1,
+      "createdBefore": "2026-12-01T16:40:05Z",
       "exhausted": false
     }
   }
