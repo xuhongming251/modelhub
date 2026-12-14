@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T14:25:51.106Z",
-  "lastRunId": 49305356425,
+  "updatedAt": "2026-12-14T15:01:23.869Z",
+  "lastRunId": 49313068445,
   "items": [
+    {
+      "id": "run_49313068445",
+      "run_id": 49313068445,
+      "artifact_id": 16767191592,
+      "filename": "ray20krea220artshoot.JMc1.safetensors",
+      "normalized_name": "ray20krea220artshoot.jmc1.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1RJa9t6vhPnfvgE9F2VcPrw?pwd=0481",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-14T15:00:37Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49305356425",
       "run_id": 49305356425,
@@ -182028,7 +182041,7 @@
   "scanState": {
     "upload.yml": {
       "page": 1,
-      "createdBefore": "2026-12-02T14:25:07Z",
+      "createdBefore": "2026-12-02T17:06:00Z",
       "exhausted": false
     }
   }
