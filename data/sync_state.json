@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T11:24:32.599Z",
-  "lastRunId": 49274896911,
+  "updatedAt": "2026-12-14T14:25:51.106Z",
+  "lastRunId": 49305356425,
   "items": [
+    {
+      "id": "run_49305356425",
+      "run_id": 49305356425,
+      "artifact_id": 16762717614,
+      "filename": "bssDesirex4Amateur.df89a20c3667b06e56942214c784eebe.safetensors",
+      "normalized_name": "bssdesirex4amateur.df89a20c3667b06e56942214c784eebe.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1AGmhUUmRuxRTdPHhM-3cyg?pwd=4599",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-14T14:25:11Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49274896911",
       "run_id": 49274896911,
@@ -182015,7 +182028,7 @@
   "scanState": {
     "upload.yml": {
       "page": 1,
-      "createdBefore": "2026-12-02T08:57:29Z",
+      "createdBefore": "2026-12-02T14:25:07Z",
       "exhausted": false
     }
   }
