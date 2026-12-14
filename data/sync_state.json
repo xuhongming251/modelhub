@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T10:21:16.155Z",
-  "lastRunId": 49232897411,
+  "updatedAt": "2026-12-14T11:22:30.764Z",
+  "lastRunId": 49274530977,
   "items": [
+    {
+      "id": "run_49274530977",
+      "run_id": 49274530977,
+      "artifact_id": 16743184139,
+      "filename": "aniframe-anime-through-the-lens",
+      "normalized_name": "aniframe-anime-through-the-lens",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1Te5L2qc-Mq7q2OykZofaDg?pwd=db11",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-14T11:21:54Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49218131090",
       "run_id": 49218131090,
@@ -182002,7 +182015,7 @@
   "scanState": {
     "upload.yml": {
       "page": 1,
-      "createdBefore": "2026-12-02T06:43:06Z",
+      "createdBefore": "2026-12-02T07:00:20Z",
       "exhausted": false
     }
   }
