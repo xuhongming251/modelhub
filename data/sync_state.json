@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T08:42:45.059Z",
-  "lastRunId": 49499760368,
+  "updatedAt": "2026-12-15T09:49:39.286Z",
+  "lastRunId": 49499881077,
   "items": [
+    {
+      "id": "run_49490922039",
+      "run_id": 49490922039,
+      "artifact_id": 16864832680,
+      "filename": "SexGod_Ideogram4_FemaleNudity_v1.safetensors",
+      "normalized_name": "sexgod_ideogram4_femalenudity_v1.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1hkR1AR3zlvch19wb9gy05w?pwd=9fc4",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-15T09:48:58Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_49499881077",
+      "run_id": 49499881077,
+      "artifact_id": 16859028793,
+      "filename": "sincosV1Epoch16.3WCs.safetensors",
+      "normalized_name": "sincosv1epoch16.3wcs.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1rN4t08usoT9m_ITMnxxZAw?pwd=d916",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-15T08:42:42Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49499760368",
       "run_id": 49499760368,
@@ -134619,19 +134645,6 @@
       "workflow": "upload.yml"
     },
     {
-      "id": "run_27458914421",
-      "run_id": 27458914421,
-      "artifact_id": 7608100549,
-      "filename": "sincosV1Epoch16.3WCs.safetensors",
-      "normalized_name": "sincosv1epoch16.3wcs.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/4cf1141e395f",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-06-13T06:20:43Z",
-      "workflow": "upload.yml"
-    },
-    {
       "id": "run_27458903628",
       "run_id": 27458903628,
       "artifact_id": 7608096401,
@@ -182106,7 +182119,7 @@
   "scanState": {
     "upload.yml": {
       "page": 1,
-      "createdBefore": "2026-12-03T13:32:33Z",
+      "createdBefore": "2026-12-03T13:36:45Z",
       "exhausted": false
     }
   }
