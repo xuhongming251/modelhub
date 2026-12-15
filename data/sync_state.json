@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T17:38:34.166Z",
-  "lastRunId": 49330351237,
+  "updatedAt": "2026-12-15T02:50:53.538Z",
+  "lastRunId": 49449992915,
   "items": [
+    {
+      "id": "run_49449992915",
+      "run_id": 49449992915,
+      "artifact_id": 16836024162,
+      "filename": "Butt-B18-x2.safetensors",
+      "normalized_name": "butt-b18-x2.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/a4afc0f7246d",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-15T02:50:14Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49330075950",
       "run_id": 49330075950,
@@ -182080,7 +182093,7 @@
   "scanState": {
     "upload.yml": {
       "page": 1,
-      "createdBefore": "2026-12-03T08:26:03Z",
+      "createdBefore": "2026-12-03T11:52:35Z",
       "exhausted": false
     }
   }
