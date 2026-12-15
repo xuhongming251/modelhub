@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T10:56:24.939Z",
-  "lastRunId": 49499881077,
+  "updatedAt": "2026-12-15T14:25:12.272Z",
+  "lastRunId": 49561824706,
   "items": [
+    {
+      "id": "run_49561824706",
+      "run_id": 49561824706,
+      "artifact_id": 16892600479,
+      "filename": "comfyuiAnimaDeltaQ35.8ac61463e011abb7f555bf46354c5ec7.zip",
+      "normalized_name": "comfyuianimadeltaq35.8ac61463e011abb7f555bf46354c5ec7.zip",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/13PdjPfYEGyQYAw7WhJonfA?pwd=04d1",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-15T14:24:28Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49491099985",
       "run_id": 49491099985,
@@ -182119,7 +182132,7 @@
   "scanState": {
     "upload.yml": {
       "page": 1,
-      "createdBefore": "2026-12-03T13:38:48Z",
+      "createdBefore": "2026-12-03T16:48:49Z",
       "exhausted": false
     }
   }
