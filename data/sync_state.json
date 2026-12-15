@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T08:41:36.286Z",
-  "lastRunId": 49499587755,
+  "updatedAt": "2026-12-15T08:42:45.059Z",
+  "lastRunId": 49499760368,
   "items": [
+    {
+      "id": "run_49499760368",
+      "run_id": 49499760368,
+      "artifact_id": 16858628209,
+      "filename": "daikiKaseV2Epoch40.HnkE.safetensors",
+      "normalized_name": "daikikasev2epoch40.hnke.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1cJ3Zl8M3TcaNkzxAn624rg?pwd=5352",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-15T08:42:07Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49499587755",
       "run_id": 49499587755,
@@ -7177,19 +7190,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-11-26T04:48:58Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_45756171394",
-      "run_id": 45756171394,
-      "artifact_id": 15088260640,
-      "filename": "daikiKaseV2Epoch40.HnkE.safetensors",
-      "normalized_name": "daikikasev2epoch40.hnke.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/18086bcd5b64",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-11-26T04:35:55Z",
       "workflow": "upload.yml"
     },
     {
