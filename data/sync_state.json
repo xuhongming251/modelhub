@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T02:50:53.538Z",
-  "lastRunId": 49449992915,
+  "updatedAt": "2026-12-15T02:51:39.312Z",
+  "lastRunId": 49450100811,
   "items": [
+    {
+      "id": "run_49450100811",
+      "run_id": 49450100811,
+      "artifact_id": 16837323476,
+      "filename": "Ass-Slider-Anima5.safetensors",
+      "normalized_name": "ass-slider-anima5.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/5ff2e6725494",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-15T02:50:58Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49449992915",
       "run_id": 49449992915,
@@ -21061,19 +21074,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-11-02T08:12:43Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_41411023523",
-      "run_id": 41411023523,
-      "artifact_id": 13125427790,
-      "filename": "Ass-Slider-Anima5.safetensors",
-      "normalized_name": "ass-slider-anima5.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/b9125e8ed95c",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-11-02T08:10:16Z",
       "workflow": "upload.yml"
     },
     {
@@ -182093,7 +182093,7 @@
   "scanState": {
     "upload.yml": {
       "page": 1,
-      "createdBefore": "2026-12-03T11:52:35Z",
+      "createdBefore": "2026-12-03T12:05:44Z",
       "exhausted": false
     }
   }
