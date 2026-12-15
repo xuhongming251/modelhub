@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T17:54:33.068Z",
-  "lastRunId": 49607870085,
+  "updatedAt": "2026-12-15T17:55:28.450Z",
+  "lastRunId": 49608167776,
   "items": [
+    {
+      "id": "run_49608167776",
+      "run_id": 49608167776,
+      "artifact_id": 16912136816,
+      "filename": "doaMarieRose.f3tY.safetensors",
+      "normalized_name": "doamarierose.f3ty.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/10gXz8B6v53mjKoUhs3fCzg?pwd=adcc",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-15T17:54:51Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49607870085",
       "run_id": 49607870085,
@@ -182171,7 +182184,7 @@
   "scanState": {
     "upload.yml": {
       "page": 1,
-      "createdBefore": "2026-12-03T17:09:16Z",
+      "createdBefore": "2026-12-03T17:09:27Z",
       "exhausted": false
     }
   }
