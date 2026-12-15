@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T17:55:28.450Z",
-  "lastRunId": 49608167776,
+  "updatedAt": "2026-12-15T17:57:04.894Z",
+  "lastRunId": 49608248431,
   "items": [
+    {
+      "id": "run_49608248431",
+      "run_id": 49608248431,
+      "artifact_id": 16912726479,
+      "filename": "bottomHeavySmallPp.d42X.safetensors",
+      "normalized_name": "bottomheavysmallpp.d42x.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1_Rbb3kB96G86o_D6xQBCYQ?pwd=288f",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-15T17:56:28Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_49608216031",
+      "run_id": 49608216031,
+      "artifact_id": 16911669054,
+      "filename": "mariedoa10.0cDK.safetensors",
+      "normalized_name": "mariedoa10.0cdk.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1ofFjuP-IjekpT0IPK4hkSg?pwd=3474",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-15T17:55:29Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49608167776",
       "run_id": 49608167776,
@@ -14,19 +40,6 @@
       "channel": "baidu",
       "channel_name": "Baidu",
       "completed_at": "2026-12-15T17:54:51Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_49607870085",
-      "run_id": 49607870085,
-      "artifact_id": 16910214720,
-      "filename": "bottomHeavySmallPp.d42X.safetensors",
-      "normalized_name": "bottomheavysmallpp.d42x.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.baidu.com/s/1P85rq26wpmIDPJ7w9bDB3w?pwd=a00e",
-      "channel": "baidu",
-      "channel_name": "Baidu",
-      "completed_at": "2026-12-15T17:53:47Z",
       "workflow": "upload.yml"
     },
     {
@@ -182173,18 +182186,12 @@
       "normalized_name": "blenderilexperimental.btlg.safetensors",
       "share_url": "https://pan.quark.cn/s/72a8a6633f8a",
       "completed_at": "2026-03-07T06:07:45Z"
-    },
-    {
-      "filename": "mariedoa10.0cDK.safetensors",
-      "normalized_name": "mariedoa10.0cdk.safetensors",
-      "share_url": "https://pan.quark.cn/s/763829d76ef6",
-      "completed_at": "2026-03-07T05:57:41Z"
     }
   ],
   "scanState": {
     "upload.yml": {
       "page": 1,
-      "createdBefore": "2026-12-03T17:09:27Z",
+      "createdBefore": "2026-12-03T17:13:43Z",
       "exhausted": false
     }
   }
