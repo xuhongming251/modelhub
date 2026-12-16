@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T16:33:13.047Z",
-  "lastRunId": 49846870223,
+  "updatedAt": "2026-12-16T18:38:00.582Z",
+  "lastRunId": 49848536688,
   "items": [
+    {
+      "id": "run_49848536688",
+      "run_id": 49848536688,
+      "artifact_id": 17035131749,
+      "filename": "ltx-2.3-22b-dev-fp8.safetensors",
+      "normalized_name": "ltx-2.3-22b-dev-fp8.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1hpnTRDfY7Q9ifv_39-EA1w?pwd=1bc0",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-16T18:37:19Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49846870223",
       "run_id": 49846870223,
@@ -88427,19 +88440,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-07-26T10:47:57Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_30197273594",
-      "run_id": 30197273594,
-      "artifact_id": 8630589758,
-      "filename": "ltx-2.3-22b-dev-fp8.safetensors",
-      "normalized_name": "ltx-2.3-22b-dev-fp8.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/308732f8d11d",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-07-26T10:03:59Z",
       "workflow": "upload.yml"
     },
     {
@@ -182256,7 +182256,7 @@
   "scanState": {
     "upload.yml": {
       "page": 2,
-      "createdBefore": "2026-12-04T13:23:59Z",
+      "createdBefore": "2026-12-04T14:50:13Z",
       "exhausted": false
     }
   }
