@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T02:00:07.023Z",
-  "lastRunId": 49681582800,
+  "updatedAt": "2026-12-16T05:24:41.790Z",
+  "lastRunId": 49724644952,
   "items": [
+    {
+      "id": "run_49724644952",
+      "run_id": 49724644952,
+      "artifact_id": 16965518276,
+      "filename": "PornMaster_Moss_SFT_Turbo_V2_int8_convrot.safetensors",
+      "normalized_name": "pornmaster_moss_sft_turbo_v2_int8_convrot.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1TlWZwn8pmqMBRDnTS_MJuA?pwd=e12c",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-16T05:23:59Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49681582800",
       "run_id": 49681582800,
@@ -182229,8 +182242,8 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 1,
-      "createdBefore": "2026-12-03T17:54:09Z",
+      "page": 2,
+      "createdBefore": "2026-12-04T13:23:59Z",
       "exhausted": false
     }
   }
