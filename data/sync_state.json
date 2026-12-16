@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T16:01:15.520Z",
-  "lastRunId": 49837625397,
+  "updatedAt": "2026-12-16T16:33:13.047Z",
+  "lastRunId": 49846870223,
   "items": [
+    {
+      "id": "run_49846870223",
+      "run_id": 49846870223,
+      "artifact_id": 17021418827,
+      "filename": "ltx-2.3-spatial-upscaler-x2-1.1.safetensors",
+      "normalized_name": "ltx-2.3-spatial-upscaler-x2-1.1.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/18jdIhL8aeguRlDJhMMF6Tg?pwd=59f1",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-16T16:32:25Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49837625397",
       "run_id": 49837625397,
@@ -82226,19 +82239,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-08-02T08:52:43Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_30740506268",
-      "run_id": 30740506268,
-      "artifact_id": 8831115561,
-      "filename": "ltx-2.3-spatial-upscaler-x2-1.1.safetensors",
-      "normalized_name": "ltx-2.3-spatial-upscaler-x2-1.1.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/d6190accedff",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-08-02T08:49:28Z",
       "workflow": "upload.yml"
     },
     {
