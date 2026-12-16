@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T15:54:24.123Z",
-  "lastRunId": 49837613041,
+  "updatedAt": "2026-12-16T16:01:15.520Z",
+  "lastRunId": 49837625397,
   "items": [
+    {
+      "id": "run_49837625397",
+      "run_id": 49837625397,
+      "artifact_id": 17019891518,
+      "filename": "gemma_3_12B_it_fp4_mixed.safetensors",
+      "normalized_name": "gemma_3_12b_it_fp4_mixed.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/13PIWQpSyVi_0LMw6jFQuhA?pwd=d323",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-16T16:00:01Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49837613041",
       "run_id": 49837613041,
@@ -78131,19 +78144,6 @@
       "channel": "baidu",
       "channel_name": "Baidu",
       "completed_at": "2026-08-05T18:45:49Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_31029858442",
-      "run_id": 31029858442,
-      "artifact_id": 8940608309,
-      "filename": "gemma_3_12B_it_fp4_mixed.safetensors",
-      "normalized_name": "gemma_3_12b_it_fp4_mixed.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.baidu.com/s/1YHSCXl4HAfVoi6Hl_YsbPQ?pwd=0ce9",
-      "channel": "baidu",
-      "channel_name": "Baidu",
-      "completed_at": "2026-08-05T17:38:11Z",
       "workflow": "upload.yml"
     },
     {
