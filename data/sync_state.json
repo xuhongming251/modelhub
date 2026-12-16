@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T23:49:23.269Z",
-  "lastRunId": 49676804828,
+  "updatedAt": "2026-12-16T00:17:25.597Z",
+  "lastRunId": 49681582800,
   "items": [
+    {
+      "id": "run_49681582800",
+      "run_id": 49681582800,
+      "artifact_id": 16946681540,
+      "filename": "qwen_MCNL_v1.0.safetensors",
+      "normalized_name": "qwen_mcnl_v1.0.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/10jdEyQhWJD-DW9jd7A3GQA?pwd=27e1",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-16T00:16:42Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49676804828",
       "run_id": 49676804828,
@@ -182217,7 +182230,7 @@
   "scanState": {
     "upload.yml": {
       "page": 1,
-      "createdBefore": "2026-12-03T17:17:48Z",
+      "createdBefore": "2026-12-03T17:54:09Z",
       "exhausted": false
     }
   }
