@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T15:39:52.561Z",
+  "updatedAt": "2026-12-17T17:21:58.448Z",
   "lastRunId": 50071667971,
   "items": [
+    {
+      "id": "run_50061481516",
+      "run_id": 50061481516,
+      "artifact_id": 17143823585,
+      "filename": "pytorch_model.bin",
+      "normalized_name": "pytorch_model.bin",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1smLnjJNW8wH-zAWnN183LA?pwd=5e0f",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-17T17:21:05Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_50071667971",
       "run_id": 50071667971,
@@ -141142,19 +141155,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-06-04T15:19:48Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_26957905251",
-      "run_id": 26957905251,
-      "artifact_id": 7414019782,
-      "filename": "pytorch_model.bin",
-      "normalized_name": "pytorch_model.bin",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/e4d1d2710d48",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-06-04T14:23:49Z",
       "workflow": "upload.yml"
     },
     {
