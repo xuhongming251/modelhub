@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T02:05:53.442Z",
-  "lastRunId": 49848536688,
+  "updatedAt": "2026-12-17T02:25:27.973Z",
+  "lastRunId": 49958944746,
   "items": [
+    {
+      "id": "run_49958944746",
+      "run_id": 49958944746,
+      "artifact_id": 17073290706,
+      "filename": "labiahood.b6ec5f6db4e916f305d3d5f68378793f.safetensors",
+      "normalized_name": "labiahood.b6ec5f6db4e916f305d3d5f68378793f.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1DhPXEmezKSkHIwD0DUJ4Jw?pwd=084a",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-17T02:24:46Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_49848536688",
       "run_id": 49848536688,
@@ -182256,7 +182269,7 @@
   "scanState": {
     "upload.yml": {
       "page": 2,
-      "createdBefore": "2026-12-04T14:50:13Z",
+      "createdBefore": "2026-12-04T21:58:11Z",
       "exhausted": false
     }
   }
