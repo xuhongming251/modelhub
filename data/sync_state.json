@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T10:45:19.292Z",
-  "lastRunId": 50034353065,
+  "updatedAt": "2026-12-17T11:23:05.185Z",
+  "lastRunId": 50041067527,
   "items": [
+    {
+      "id": "run_50041067527",
+      "run_id": 50041067527,
+      "artifact_id": 17107549828,
+      "filename": "mossFlatColorV5.8cea454fd5131239f6ae2f64ec8c82d3.safetensors",
+      "normalized_name": "mossflatcolorv5.8cea454fd5131239f6ae2f64ec8c82d3.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/13lEsNQIZ1xzz6pefI8M_uw?pwd=ae27",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-17T11:22:23Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_50034353065",
       "run_id": 50034353065,
@@ -182347,7 +182360,7 @@
   "scanState": {
     "upload.yml": {
       "page": 2,
-      "createdBefore": "2026-12-04T21:58:11Z",
+      "createdBefore": "2026-12-05T09:44:40Z",
       "exhausted": false
     }
   }
