@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T06:00:03.753Z",
+  "updatedAt": "2026-12-19T06:01:15.523Z",
   "lastRunId": 50451734967,
   "items": [
+    {
+      "id": "run_50451671907",
+      "run_id": 50451671907,
+      "artifact_id": 17294976747,
+      "filename": "und3r_t0ilet_anima_000001500.safetensors",
+      "normalized_name": "und3r_t0ilet_anima_000001500.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/ae2f8e7e584e",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-19T06:00:28Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_50451723868",
+      "run_id": 50451723868,
+      "artifact_id": 17293909956,
+      "filename": "tktgtconcept_v1.safetensors",
+      "normalized_name": "tktgtconcept_v1.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/6ccdd9591c57",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2026-12-19T06:00:00Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_50451697072",
       "run_id": 50451697072,
@@ -182840,8 +182866,8 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 4,
-      "createdBefore": null,
+      "page": 3,
+      "createdBefore": "2026-12-05T18:15:24Z",
       "exhausted": false
     }
   }
