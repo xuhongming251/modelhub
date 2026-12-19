@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T18:32:17.480Z",
-  "lastRunId": 50509579471,
+  "updatedAt": "2026-12-19T18:36:14.501Z",
+  "lastRunId": 50524343193,
   "items": [
+    {
+      "id": "run_50524343193",
+      "run_id": 50524343193,
+      "artifact_id": 17323504466,
+      "filename": "silverpalaceStyleV1.5jtA.safetensors",
+      "normalized_name": "silverpalacestylev1.5jta.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1acYxneP597gpnIebKPYbOw?pwd=db7c",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-19T18:35:28Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_50509579471",
       "run_id": 50509579471,
@@ -17668,19 +17681,6 @@
       "channel": "baidu",
       "channel_name": "Baidu",
       "completed_at": "2026-11-08T03:48:01Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_42440950519",
-      "run_id": 42440950519,
-      "artifact_id": 13601433192,
-      "filename": "silverpalaceStyleV1.5jtA.safetensors",
-      "normalized_name": "silverpalacestylev1.5jta.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/0e40057a9315",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-11-08T03:02:06Z",
       "workflow": "upload.yml"
     },
     {
