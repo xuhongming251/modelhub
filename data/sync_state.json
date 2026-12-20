@@ -1,19 +1,32 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T09:45:25.525Z",
-  "lastRunId": 50609113497,
+  "updatedAt": "2026-12-20T10:33:38.818Z",
+  "lastRunId": 50613786041,
   "items": [
     {
-      "id": "run_50609113497",
-      "run_id": 50609113497,
-      "artifact_id": 17359550765,
+      "id": "run_50613786041",
+      "run_id": 50613786041,
+      "artifact_id": 17360986850,
+      "filename": "download",
+      "normalized_name": "download",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1dCI_dLb8RmI8EpenAev3dA?pwd=45ba",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-20T10:32:47Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_50609202878",
+      "run_id": 50609202878,
+      "artifact_id": 17358897504,
       "filename": "full-client",
       "normalized_name": "full-client",
       "original_url": "",
-      "share_url": "https://pan.baidu.com/s/1ZbLAcwucELU1HSRpuN7xYg?pwd=62bd",
+      "share_url": "https://pan.baidu.com/s/1AVvHLg9IJAfBG1jEOP_1Wg?pwd=7979",
       "channel": "baidu",
       "channel_name": "Baidu",
-      "completed_at": "2026-12-20T09:44:37Z",
+      "completed_at": "2026-12-20T09:45:24Z",
       "workflow": "upload.yml"
     },
     {
@@ -17239,19 +17252,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-11-09T08:54:46Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_42588841366",
-      "run_id": 42588841366,
-      "artifact_id": 13659938051,
-      "filename": "download",
-      "normalized_name": "download",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/9504d2612886",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-11-09T08:50:52Z",
       "workflow": "upload.yml"
     },
     {
