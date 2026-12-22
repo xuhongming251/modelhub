@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T09:01:57.866Z",
-  "lastRunId": 51015252609,
+  "updatedAt": "2026-12-22T12:44:52.894Z",
+  "lastRunId": 51060407486,
   "items": [
+    {
+      "id": "run_51060407486",
+      "run_id": 51060407486,
+      "artifact_id": 17547047617,
+      "filename": "anirealMossLoraV1.eynb.safetensors",
+      "normalized_name": "anirealmosslorav1.eynb.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/14Y9yuachqa_QL-LerUUXJQ?pwd=dfac",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-22T12:44:06Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_51013729716",
       "run_id": 51013729716,
@@ -20021,19 +20034,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-11-04T16:25:54Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_41864963791",
-      "run_id": 41864963791,
-      "artifact_id": 13340793915,
-      "filename": "anirealMossLoraV1.eynb.safetensors",
-      "normalized_name": "anirealmosslorav1.eynb.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/fe9c688f8d3a",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-11-04T16:23:11Z",
       "workflow": "upload.yml"
     },
     {
@@ -183010,7 +183010,7 @@
   "scanState": {
     "upload.yml": {
       "page": 4,
-      "createdBefore": "2026-12-06T12:55:10Z",
+      "createdBefore": "2026-12-06T17:12:58Z",
       "exhausted": false
     }
   }
