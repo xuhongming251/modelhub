@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T07:49:13.792Z",
-  "lastRunId": 50906784068,
+  "updatedAt": "2026-12-22T08:57:43.855Z",
+  "lastRunId": 51015252609,
   "items": [
+    {
+      "id": "run_51015252609",
+      "run_id": 51015252609,
+      "artifact_id": 17527902766,
+      "filename": "OllamaSetup.exe",
+      "normalized_name": "ollamasetup.exe",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1SuO7snsC6t6_EJLZEe5BQA?pwd=0d0f",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-22T08:56:47Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_51013681873",
+      "run_id": 51013681873,
+      "artifact_id": 17527936591,
+      "filename": "krea2_darkbrush.safetensors",
+      "normalized_name": "krea2_darkbrush.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1MvJaXKaTpnjZ9oxOzaHcrQ?pwd=30c6",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-22T08:45:05Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_50906784068",
       "run_id": 50906784068,
@@ -27366,19 +27392,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-10-27T15:30:16Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_40522483482",
-      "run_id": 40522483482,
-      "artifact_id": 12741643951,
-      "filename": "OllamaSetup.exe",
-      "normalized_name": "ollamasetup.exe",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/51ed9a611a1d",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-10-27T14:35:41Z",
       "workflow": "upload.yml"
     },
     {
@@ -80575,19 +80588,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-08-04T08:34:52Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_30892087905",
-      "run_id": 30892087905,
-      "artifact_id": 8885492053,
-      "filename": "krea2_darkbrush.safetensors",
-      "normalized_name": "krea2_darkbrush.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/f7b61d66afc6",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-08-04T08:29:42Z",
       "workflow": "upload.yml"
     },
     {
@@ -183010,7 +183010,7 @@
   "scanState": {
     "upload.yml": {
       "page": 4,
-      "createdBefore": "2026-12-06T11:38:35Z",
+      "createdBefore": "2026-12-06T12:55:10Z",
       "exhausted": false
     }
   }
