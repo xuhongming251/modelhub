@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T08:57:43.855Z",
+  "updatedAt": "2026-12-22T09:01:57.866Z",
   "lastRunId": 51015252609,
   "items": [
+    {
+      "id": "run_51013729716",
+      "run_id": 51013729716,
+      "artifact_id": 17529236867,
+      "filename": "krea2_turbo_fp8_scaled.safetensors",
+      "normalized_name": "krea2_turbo_fp8_scaled.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1MY7XFS9YZjpCL1FhLbYD3g?pwd=198b",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-22T09:01:07Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_51015252609",
       "run_id": 51015252609,
@@ -13430,19 +13443,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-11-17T03:12:22Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_44003654016",
-      "run_id": 44003654016,
-      "artifact_id": 14294121539,
-      "filename": "krea2_turbo_fp8_scaled.safetensors",
-      "normalized_name": "krea2_turbo_fp8_scaled.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/060343aad45e",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-11-17T02:38:24Z",
       "workflow": "upload.yml"
     },
     {
