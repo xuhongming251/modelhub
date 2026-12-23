@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T15:57:21.980Z",
-  "lastRunId": 51349518256,
+  "updatedAt": "2026-12-23T17:19:19.339Z",
+  "lastRunId": 51385103958,
   "items": [
+    {
+      "id": "run_51385103958",
+      "run_id": 51385103958,
+      "artifact_id": 17688671024,
+      "filename": "Qwen4-35B-A3B-Abliterated-NVFP4.basalt",
+      "normalized_name": "qwen4-35b-a3b-abliterated-nvfp4.basalt",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/18JRbBgQtBkPzMWMyA_2gJw?pwd=4fd1",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-23T17:18:26Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_51349518256",
       "run_id": 51349518256,
@@ -183101,7 +183114,7 @@
   "scanState": {
     "upload.yml": {
       "page": 4,
-      "createdBefore": "2026-12-07T02:04:31Z",
+      "createdBefore": "2026-12-07T02:47:27Z",
       "exhausted": false
     }
   }
