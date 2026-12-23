@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T13:32:24.921Z",
-  "lastRunId": 51344273294,
+  "updatedAt": "2026-12-23T13:58:34.139Z",
+  "lastRunId": 51349518256,
   "items": [
+    {
+      "id": "run_51349518256",
+      "run_id": 51349518256,
+      "artifact_id": 17670400211,
+      "filename": "llama_cpp_python-0.3.46+cu128-cp313-cp313-win_amd64.whl",
+      "normalized_name": "llama_cpp_python-0.3.46+cu128-cp313-cp313-win_amd64.whl",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1KBtohK2oyDfdptDEZwEk-A?pwd=642f",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-23T13:57:46Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_51344273294",
       "run_id": 51344273294,
