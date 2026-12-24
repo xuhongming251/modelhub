@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T17:19:19.339Z",
-  "lastRunId": 51385103958,
+  "updatedAt": "2026-12-24T16:30:26.000Z",
+  "lastRunId": 51624419753,
   "items": [
+    {
+      "id": "run_51624419753",
+      "run_id": 51624419753,
+      "artifact_id": 17784367217,
+      "filename": "ComfyUI_windows_portable_nvidia.7z",
+      "normalized_name": "comfyui_windows_portable_nvidia.7z",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1g1pJ-Pwo-fkcFgnrWNq75A?pwd=d6f3",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-24T16:29:36Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_51385103958",
       "run_id": 51385103958,
@@ -11259,19 +11272,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-11-21T05:41:56Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_44866547950",
-      "run_id": 44866547950,
-      "artifact_id": 14691752512,
-      "filename": "ComfyUI_windows_portable_nvidia.7z",
-      "normalized_name": "comfyui_windows_portable_nvidia.7z",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/931071682831",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-11-21T04:32:28Z",
       "workflow": "upload.yml"
     },
     {
@@ -183114,7 +183114,7 @@
   "scanState": {
     "upload.yml": {
       "page": 4,
-      "createdBefore": "2026-12-07T02:47:27Z",
+      "createdBefore": "2026-12-07T03:28:08Z",
       "exhausted": false
     }
   }
