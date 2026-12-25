@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T08:34:01.837Z",
-  "lastRunId": 51748788110,
+  "updatedAt": "2026-12-25T19:20:33.591Z",
+  "lastRunId": 51796852554,
   "items": [
+    {
+      "id": "run_51796852554",
+      "run_id": 51796852554,
+      "artifact_id": 17868156507,
+      "filename": "Qwen4-35B-A3B-UD-IQ2_M-00001-of-00002.gguf",
+      "normalized_name": "qwen4-35b-a3b-ud-iq2_m-00001-of-00002.gguf",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/15yOxYvSK-ckxcJgQLMQisw?pwd=9f46",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-25T19:19:26Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_51746843183",
       "run_id": 51746843183,
@@ -183270,7 +183283,7 @@
   "scanState": {
     "upload.yml": {
       "page": 5,
-      "createdBefore": "2026-12-07T08:36:13Z",
+      "createdBefore": "2026-12-07T12:57:09Z",
       "exhausted": false
     }
   }
