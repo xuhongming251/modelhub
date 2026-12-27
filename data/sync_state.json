@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T17:29:13.619Z",
+  "updatedAt": "2026-12-27T17:31:50.273Z",
   "lastRunId": 52139828308,
   "items": [
+    {
+      "id": "run_52137227370",
+      "run_id": 52137227370,
+      "artifact_id": 17990875098,
+      "filename": "granblueMossBaseD32.gQGr.safetensors",
+      "normalized_name": "granbluemossbased32.gqgr.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1T8PtJL-tRUNqqkZNg2EN3A?pwd=38f7",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-27T17:30:58Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_52138273338",
       "run_id": 52138273338,
@@ -183360,7 +183373,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 6,
+      "page": 5,
       "createdBefore": "2026-12-08T13:18:28Z",
       "exhausted": false
     }
