@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T16:21:38.277Z",
-  "lastRunId": 52136609301,
+  "updatedAt": "2026-12-27T16:47:45.368Z",
+  "lastRunId": 52139828308,
   "items": [
+    {
+      "id": "run_52139828308",
+      "run_id": 52139828308,
+      "artifact_id": 17988675848,
+      "filename": "sanguomoudingv1.eT3i.safetensors",
+      "normalized_name": "sanguomoudingv1.et3i.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1gplfbFxdR0lWKoei2e0h8Q?pwd=8623",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-27T16:46:49Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_52136609301",
       "run_id": 52136609301,
@@ -183347,8 +183360,8 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 5,
-      "createdBefore": "2026-12-08T04:55:02Z",
+      "page": 6,
+      "createdBefore": "2026-12-08T13:18:28Z",
       "exhausted": false
     }
   }
