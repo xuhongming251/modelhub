@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T18:54:57.381Z",
-  "lastRunId": 51951562409,
+  "updatedAt": "2026-12-27T05:42:46.125Z",
+  "lastRunId": 52063833547,
   "items": [
+    {
+      "id": "run_52063833547",
+      "run_id": 52063833547,
+      "artifact_id": 17958011008,
+      "filename": "OllamaSetup.exe",
+      "normalized_name": "ollamasetup.exe",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1SZB7WVZEFYB0oyNLOdAPpA?pwd=37b2",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-27T05:41:54Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_51951562409",
       "run_id": 51951562409,
@@ -430,19 +443,6 @@
       "channel": "baidu",
       "channel_name": "Baidu",
       "completed_at": "2026-12-22T09:01:07Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_51015252609",
-      "run_id": 51015252609,
-      "artifact_id": 17527902766,
-      "filename": "OllamaSetup.exe",
-      "normalized_name": "ollamasetup.exe",
-      "original_url": "",
-      "share_url": "https://pan.baidu.com/s/1SuO7snsC6t6_EJLZEe5BQA?pwd=0d0f",
-      "channel": "baidu",
-      "channel_name": "Baidu",
-      "completed_at": "2026-12-22T08:56:47Z",
       "workflow": "upload.yml"
     },
     {
@@ -183335,7 +183335,7 @@
   "scanState": {
     "upload.yml": {
       "page": 5,
-      "createdBefore": "2026-12-07T14:36:19Z",
+      "createdBefore": "2026-12-08T04:55:02Z",
       "exhausted": false
     }
   }
