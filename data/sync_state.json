@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T03:43:21.309Z",
-  "lastRunId": 52218170635,
+  "updatedAt": "2026-12-28T05:51:22.340Z",
+  "lastRunId": 52232015650,
   "items": [
+    {
+      "id": "run_52232015650",
+      "run_id": 52232015650,
+      "artifact_id": 18025158375,
+      "filename": "Krea2 Anime_cgi_semireal UWUv3_.safetensors",
+      "normalized_name": "krea2 anime_cgi_semireal uwuv3_.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1IhWszoQBNJsJStaPzApIdw?pwd=673b",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-28T05:50:32Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_52218170635",
       "run_id": 52218170635,
@@ -183387,7 +183400,7 @@
   "scanState": {
     "upload.yml": {
       "page": 5,
-      "createdBefore": "2026-12-08T13:18:28Z",
+      "createdBefore": "2026-12-08T18:27:10Z",
       "exhausted": false
     }
   }
