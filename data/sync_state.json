@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T01:30:14.470Z",
-  "lastRunId": 52139828308,
+  "updatedAt": "2026-12-28T03:43:21.309Z",
+  "lastRunId": 52218170635,
   "items": [
+    {
+      "id": "run_52218170635",
+      "run_id": 52218170635,
+      "artifact_id": 18018802623,
+      "filename": "VISE-Runner-Bundle-1.2.0-windows-x64.zip",
+      "normalized_name": "vise-runner-bundle-1.2.0-windows-x64.zip",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1H_eUJsSY7fzuHbJJzn3qGg?pwd=c4d3",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-28T03:42:27Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_52137227370",
       "run_id": 52137227370,
@@ -183373,7 +183386,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 6,
+      "page": 5,
       "createdBefore": "2026-12-08T13:18:28Z",
       "exhausted": false
     }
