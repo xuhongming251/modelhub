@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T09:11:15.311Z",
-  "lastRunId": 52261488354,
+  "updatedAt": "2026-12-28T11:48:19.095Z",
+  "lastRunId": 52286407148,
   "items": [
+    {
+      "id": "run_52286407148",
+      "run_id": 52286407148,
+      "artifact_id": 18048245346,
+      "filename": "Qwen3-VL-8B-Heretic2.1_INT8convrot.safetensors",
+      "normalized_name": "qwen3-vl-8b-heretic2.1_int8convrot.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1BpdkxSl8yk16e3TRsS0HBA?pwd=36c1",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-28T11:47:16Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_52261488354",
       "run_id": 52261488354,
@@ -183400,7 +183413,7 @@
   "scanState": {
     "upload.yml": {
       "page": 5,
-      "createdBefore": "2026-12-08T18:27:10Z",
+      "createdBefore": "2026-12-08T19:30:18Z",
       "exhausted": false
     }
   }
