@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T02:15:38.030Z",
-  "lastRunId": 52428955589,
+  "updatedAt": "2026-12-29T02:30:38.390Z",
+  "lastRunId": 52429748802,
   "items": [
+    {
+      "id": "run_52429748802",
+      "run_id": 52429748802,
+      "artifact_id": 18108530509,
+      "filename": "elsword-files-archive.zip",
+      "normalized_name": "elsword-files-archive.zip",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1KJaVDHq_3BE8pipjjeiDBA?pwd=f23a",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-29T02:29:34Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_52428955589",
       "run_id": 52428955589,
@@ -183465,7 +183478,7 @@
   "scanState": {
     "upload.yml": {
       "page": 6,
-      "createdBefore": "2026-12-08T20:30:53Z",
+      "createdBefore": "2026-12-09T00:40:06Z",
       "exhausted": false
     }
   }
