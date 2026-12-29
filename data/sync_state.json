@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T01:57:24.379Z",
-  "lastRunId": 52427173161,
+  "updatedAt": "2026-12-29T02:15:38.030Z",
+  "lastRunId": 52428955589,
   "items": [
+    {
+      "id": "run_52428955589",
+      "run_id": 52428955589,
+      "artifact_id": 18106367747,
+      "filename": "Elsword_KR_201303.7z",
+      "normalized_name": "elsword_kr_201303.7z",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1aQS_MlUTm1BB7GQ5Rz6qkA?pwd=a31b",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-29T02:14:47Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_52427173161",
       "run_id": 52427173161,
@@ -183452,7 +183465,7 @@
   "scanState": {
     "upload.yml": {
       "page": 6,
-      "createdBefore": "2026-12-08T20:23:56Z",
+      "createdBefore": "2026-12-08T20:30:53Z",
       "exhausted": false
     }
   }
