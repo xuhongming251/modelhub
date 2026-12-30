@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T18:44:53.138Z",
-  "lastRunId": 52557312234,
+  "updatedAt": "2026-12-30T00:05:18.143Z",
+  "lastRunId": 52636643122,
   "items": [
+    {
+      "id": "run_52636643122",
+      "run_id": 52636643122,
+      "artifact_id": 18196630131,
+      "filename": "sulphur_dev_bf16.safetensors",
+      "normalized_name": "sulphur_dev_bf16.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1tVuCuNHYBTqCmPUyRB4Q5A?pwd=911e",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-30T00:04:29Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_52528105432",
       "run_id": 52528105432,
@@ -122526,19 +122539,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-06-24T17:44:07Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_28117586708",
-      "run_id": 28117586708,
-      "artifact_id": 7857659383,
-      "filename": "sulphur_dev_bf16.safetensors",
-      "normalized_name": "sulphur_dev_bf16.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/1f5bc00a43fc",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-06-24T17:42:17Z",
       "workflow": "upload.yml"
     },
     {
