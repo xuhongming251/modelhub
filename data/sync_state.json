@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T09:28:21.557Z",
-  "lastRunId": 52939464916,
+  "updatedAt": "2026-12-31T09:32:41.476Z",
+  "lastRunId": 52939954681,
   "items": [
+    {
+      "id": "run_52939954681",
+      "run_id": 52939954681,
+      "artifact_id": 18319576404,
+      "filename": "Lumen_MOSS_Heal_5000.safetensors",
+      "normalized_name": "lumen_moss_heal_5000.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1bcIndGNoxoV4Ga0zzuwLfw?pwd=3aef",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-31T09:32:03Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_52939464916",
       "run_id": 52939464916,
@@ -184011,7 +184024,7 @@
   "scanState": {
     "upload.yml": {
       "page": 3,
-      "createdBefore": "2026-12-11T09:15:42Z",
+      "createdBefore": "2026-12-11T14:44:17Z",
       "exhausted": false
     }
   }
