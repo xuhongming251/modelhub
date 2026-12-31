@@ -1,8 +1,73 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T05:40:59.949Z",
-  "lastRunId": 52909860965,
+  "updatedAt": "2026-12-31T06:26:08.407Z",
+  "lastRunId": 52912869418,
   "items": [
+    {
+      "id": "run_52912849169",
+      "run_id": 52912849169,
+      "artifact_id": 18309421893,
+      "filename": "illustriousXLV01.C4Ut.safetensors",
+      "normalized_name": "illustriousxlv01.c4ut.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/142rT-x86C4CH3idBljGf_w?pwd=cd3e",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-31T06:25:24Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_52912869418",
+      "run_id": 52912869418,
+      "artifact_id": 18307219542,
+      "filename": "guyuena20IL.QhUA.safetensors",
+      "normalized_name": "guyuena20il.qhua.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1Swj3ZWOBWTfy3hBWMquxSQ?pwd=ffd3",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-31T06:04:50Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_52910335019",
+      "run_id": 52910335019,
+      "artifact_id": 18308506351,
+      "filename": "anima38BV6.JEoO.safetensors",
+      "normalized_name": "anima38bv6.jeoo.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1zb4dsDOFkb2o-XXR549QTw?pwd=931c",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-31T05:56:09Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_52911492888",
+      "run_id": 52911492888,
+      "artifact_id": 18308290518,
+      "filename": "yaemikogenshinixlV2.R6Qj.safetensors",
+      "normalized_name": "yaemikogenshinixlv2.r6qj.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1uwzYmjiuJbVmLTCLVcjssg?pwd=3542",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-31T05:53:08Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_52908664515",
+      "run_id": 52908664515,
+      "artifact_id": 18307401624,
+      "filename": "matureritualV204.wUL0.safetensors",
+      "normalized_name": "matureritualv204.wul0.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1S1swW3CHABA2HwsHhwHtnQ?pwd=d6bd",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-31T05:46:34Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_52909860965",
       "run_id": 52909860965,
@@ -91719,19 +91784,6 @@
       "workflow": "upload.yml"
     },
     {
-      "id": "run_30106905694",
-      "run_id": 30106905694,
-      "artifact_id": 8601974960,
-      "filename": "illustriousXLV01.C4Ut.safetensors",
-      "normalized_name": "illustriousxlv01.c4ut.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/acd308b0f990",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-07-24T15:50:08Z",
-      "workflow": "upload.yml"
-    },
-    {
       "id": "run_30106757496",
       "run_id": 30106757496,
       "artifact_id": 8601901602,
@@ -127440,19 +127492,6 @@
       "channel": "quark",
       "channel_name": "Quark",
       "completed_at": "2026-06-19T06:28:46Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_27808381692",
-      "run_id": 27808381692,
-      "artifact_id": 7742750400,
-      "filename": "matureritualV204.wUL0.safetensors",
-      "normalized_name": "matureritualv204.wul0.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/1a8b055b049c",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-06-19T05:58:14Z",
       "workflow": "upload.yml"
     },
     {
@@ -183958,8 +183997,8 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 7,
-      "createdBefore": "2026-12-10T22:22:19Z",
+      "page": 2,
+      "createdBefore": "2026-12-11T02:59:14Z",
       "exhausted": false
     }
   }
