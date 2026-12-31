@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T05:27:59.200Z",
-  "lastRunId": 52908327305,
+  "updatedAt": "2026-12-31T05:40:59.949Z",
+  "lastRunId": 52909860965,
   "items": [
+    {
+      "id": "run_52909860965",
+      "run_id": 52909860965,
+      "artifact_id": 18306989131,
+      "filename": "Douluo_Dalu_IV__Bai_Xiuxiu_v2.safetensors",
+      "normalized_name": "douluo_dalu_iv__bai_xiuxiu_v2.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1BpwWad6kRlvdmQtBaqc_gw?pwd=de76",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-31T05:39:58Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_52908327305",
       "run_id": 52908327305,
@@ -183945,7 +183958,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 3,
+      "page": 7,
       "createdBefore": "2026-12-10T22:22:19Z",
       "exhausted": false
     }
