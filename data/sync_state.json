@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T02:16:12.084Z",
-  "lastRunId": 52709351012,
+  "updatedAt": "2026-12-31T04:36:10.614Z",
+  "lastRunId": 52902249427,
   "items": [
+    {
+      "id": "run_52902249427",
+      "run_id": 52902249427,
+      "artifact_id": 18303184338,
+      "filename": "猫饼animaL.SgO3.safetensors",
+      "normalized_name": "猫饼animal.sgo3.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1AudEfIqMVC6s4tZc2r1xvg?pwd=6eb2",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-31T04:35:29Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_52709351012",
       "run_id": 52709351012,
@@ -183763,8 +183776,8 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 6,
-      "createdBefore": "2026-12-10T09:04:10Z",
+      "page": 10,
+      "createdBefore": null,
       "exhausted": false
     }
   }
