@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T04:53:40.489Z",
-  "lastRunId": 52904284698,
+  "updatedAt": "2026-12-31T04:56:19.821Z",
+  "lastRunId": 52904432823,
   "items": [
+    {
+      "id": "run_52904432823",
+      "run_id": 52904432823,
+      "artifact_id": 18304283096,
+      "filename": "ilAHY220style000023.51cY.safetensors",
+      "normalized_name": "ilahy220style000023.51cy.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1guqwgsi5iiCmKCz-s8mdZA?pwd=ed8d",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-31T04:55:23Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_52904284698",
       "run_id": 52904284698,
@@ -183841,7 +183854,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 5,
+      "page": 7,
       "createdBefore": "2026-12-10T13:52:43Z",
       "exhausted": false
     }
