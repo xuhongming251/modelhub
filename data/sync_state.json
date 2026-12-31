@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T08:09:09.430Z",
-  "lastRunId": 52928445649,
+  "updatedAt": "2026-12-31T09:28:21.557Z",
+  "lastRunId": 52939464916,
   "items": [
+    {
+      "id": "run_52939464916",
+      "run_id": 52939464916,
+      "artifact_id": 18319830597,
+      "filename": "nai3_v5_step1495.safetensors",
+      "normalized_name": "nai3_v5_step1495.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1MsEP7y6D5lPHbm0NJG3lkw?pwd=1868",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-31T09:27:32Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_52928445649",
       "run_id": 52928445649,
@@ -183998,7 +184011,7 @@
   "scanState": {
     "upload.yml": {
       "page": 3,
-      "createdBefore": "2026-12-11T09:15:09Z",
+      "createdBefore": "2026-12-11T09:15:42Z",
       "exhausted": false
     }
   }
