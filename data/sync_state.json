@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T09:44:41.808Z",
-  "lastRunId": 52939954681,
+  "updatedAt": "2026-12-31T12:52:49.065Z",
+  "lastRunId": 52966995948,
   "items": [
+    {
+      "id": "run_52966995948",
+      "run_id": 52966995948,
+      "artifact_id": 18331510316,
+      "filename": "rimixoa.M05W.safetensors",
+      "normalized_name": "rimixoa.m05w.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1YtIQUnSaE-eCeoBcZQ84TQ?pwd=71e4",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-31T12:52:02Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_52939954681",
       "run_id": 52939954681,
@@ -109646,19 +109659,6 @@
       "workflow": "upload.yml"
     },
     {
-      "id": "run_28760675743",
-      "run_id": 28760675743,
-      "artifact_id": 8097450137,
-      "filename": "rimixoa.M05W.safetensors",
-      "normalized_name": "rimixoa.m05w.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/f35ff3b70c1f",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-07-06T00:43:19Z",
-      "workflow": "upload.yml"
-    },
-    {
       "id": "run_28760582242",
       "run_id": 28760582242,
       "artifact_id": 8097415583,
@@ -184023,8 +184023,8 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 6,
-      "createdBefore": "2026-12-11T14:44:17Z",
+      "page": 3,
+      "createdBefore": "2026-12-11T14:45:00Z",
       "exhausted": false
     }
   }
