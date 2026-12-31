@@ -1,8 +1,47 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T05:17:15.401Z",
-  "lastRunId": 52907134561,
+  "updatedAt": "2026-12-31T05:27:59.200Z",
+  "lastRunId": 52908327305,
   "items": [
+    {
+      "id": "run_52908327305",
+      "run_id": 52908327305,
+      "artifact_id": 18307130082,
+      "filename": "ilHCGG20style20V2.gFAf.safetensors",
+      "normalized_name": "ilhcgg20style20v2.gfaf.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1d5mtN-QjEKgHLaehByHUXw?pwd=4284",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-31T05:27:05Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_52907247330",
+      "run_id": 52907247330,
+      "artifact_id": 18306405948,
+      "filename": "Douluo_Dalu_IV__Bai_Xiuxiu.safetensors",
+      "normalized_name": "douluo_dalu_iv__bai_xiuxiu.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1DbDfNID5Ok6kNTPM1_9EFA?pwd=db75",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-31T05:17:13Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_52907188685",
+      "run_id": 52907188685,
+      "artifact_id": 18306440605,
+      "filename": "Douluo_Dalu_IV__Lan_Mengqin.safetensors",
+      "normalized_name": "douluo_dalu_iv__lan_mengqin.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1vsorj4Pyyp-pFug-LRYnxQ?pwd=f448",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-31T05:16:45Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_52907134561",
       "run_id": 52907134561,
@@ -183906,8 +183945,8 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 7,
-      "createdBefore": "2026-12-10T13:52:43Z",
+      "page": 3,
+      "createdBefore": "2026-12-10T22:22:19Z",
       "exhausted": false
     }
   }
