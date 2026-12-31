@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T04:36:10.614Z",
-  "lastRunId": 52902249427,
+  "updatedAt": "2026-12-31T04:40:00.353Z",
+  "lastRunId": 52902668701,
   "items": [
+    {
+      "id": "run_52902668701",
+      "run_id": 52902668701,
+      "artifact_id": 18304846277,
+      "filename": "ilCampinglamp20style.ueFM.safetensors",
+      "normalized_name": "ilcampinglamp20style.uefm.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1qIYuxqruRpwwsCZos2yJdw?pwd=c64f",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2026-12-31T04:39:10Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_52902249427",
       "run_id": 52902249427,
@@ -183776,8 +183789,8 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 10,
-      "createdBefore": null,
+      "page": 7,
+      "createdBefore": "2026-12-10T13:52:43Z",
       "exhausted": false
     }
   }
