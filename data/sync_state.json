@@ -1,8 +1,34 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T06:04:42.979Z",
-  "lastRunId": 53098007317,
+  "updatedAt": "2027-01-01T06:05:48.921Z",
+  "lastRunId": 53098124774,
   "items": [
+    {
+      "id": "run_53098124726",
+      "run_id": 53098124726,
+      "artifact_id": 18385520424,
+      "filename": "illu_Ruttleberg_Luciana-63.safetensors",
+      "normalized_name": "illu_ruttleberg_luciana-63.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/97bfa18c65de",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2027-01-01T06:05:06Z",
+      "workflow": "upload.yml"
+    },
+    {
+      "id": "run_53098124774",
+      "run_id": 53098124774,
+      "artifact_id": 18385066817,
+      "filename": "All Works Maid - Luciana Ruttleberg.safetensors",
+      "normalized_name": "all works maid - luciana ruttleberg.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/648c783b3adf",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2027-01-01T06:05:04Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_53098007317",
       "run_id": 53098007317,
@@ -184036,7 +184062,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 4,
+      "page": 3,
       "createdBefore": "2026-12-11T18:01:25Z",
       "exhausted": false
     }
