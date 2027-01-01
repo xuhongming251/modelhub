@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-01T03:56:00.055Z",
-  "lastRunId": 52966995948,
+  "updatedAt": "2027-01-01T06:04:42.979Z",
+  "lastRunId": 53098007317,
   "items": [
+    {
+      "id": "run_53098007317",
+      "run_id": 53098007317,
+      "artifact_id": 18384433261,
+      "filename": "anima_Ruttleberg_Luciana-29.safetensors",
+      "normalized_name": "anima_ruttleberg_luciana-29.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.quark.cn/s/760384b6fb45",
+      "channel": "quark",
+      "channel_name": "Quark",
+      "completed_at": "2027-01-01T06:03:35Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_52966995948",
       "run_id": 52966995948,
@@ -184023,7 +184036,7 @@
   ],
   "scanState": {
     "upload.yml": {
-      "page": 6,
+      "page": 4,
       "createdBefore": "2026-12-11T18:01:25Z",
       "exhausted": false
     }
