@@ -1,8 +1,21 @@
 {
   "version": 1,
-  "updatedAt": "2027-01-02T04:30:46.065Z",
-  "lastRunId": 53248275422,
+  "updatedAt": "2027-01-02T06:48:03.915Z",
+  "lastRunId": 53262031512,
   "items": [
+    {
+      "id": "run_53262031512",
+      "run_id": 53262031512,
+      "artifact_id": 18450582926,
+      "filename": "deepseekMaidOutfit.7HlR.safetensors",
+      "normalized_name": "deepseekmaidoutfit.7hlr.safetensors",
+      "original_url": "",
+      "share_url": "https://pan.baidu.com/s/1h60sYdagB4ynTW0vcieRsA?pwd=9060",
+      "channel": "baidu",
+      "channel_name": "Baidu",
+      "completed_at": "2027-01-02T06:47:00Z",
+      "workflow": "upload.yml"
+    },
     {
       "id": "run_53248275422",
       "run_id": 53248275422,
@@ -27522,19 +27535,6 @@
       "channel": "baidu",
       "channel_name": "Baidu",
       "completed_at": "2026-10-29T07:34:29Z",
-      "workflow": "upload.yml"
-    },
-    {
-      "id": "run_40832922847",
-      "run_id": 40832922847,
-      "artifact_id": 12879700396,
-      "filename": "deepseekMaidOutfit.7HlR.safetensors",
-      "normalized_name": "deepseekmaidoutfit.7hlr.safetensors",
-      "original_url": "",
-      "share_url": "https://pan.quark.cn/s/717467f07206",
-      "channel": "quark",
-      "channel_name": "Quark",
-      "completed_at": "2026-10-29T07:03:24Z",
       "workflow": "upload.yml"
     },
     {
